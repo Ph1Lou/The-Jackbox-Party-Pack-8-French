@@ -27,7 +27,7 @@
   {
     "id": "76203",
     "isValid": "",
-    "question": "Comment aimeriez-vous être géré ?",
+    "question": "Comment aimeriez-vous que votre responsable vous accompagne ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -35,7 +35,7 @@
   {
     "id": "76204",
     "isValid": "",
-    "question": "Quel est le travail de vos rêves?",
+    "question": "Quel est le métier de vos rêves ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -75,7 +75,7 @@
   {
     "id": "76211",
     "isValid": "",
-    "question": "Que faisiez-vous pendant l'interruption de votre carrière professionnelle ?",
+    "question": "Qu'avez-vous fait pendant cette période sans emploi ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -99,7 +99,7 @@
   {
     "id": "76215",
     "isValid": "",
-    "question": "Comment avez-vous entendu parler de ce job?",
+    "question": "Comment avez-vous entendu parler de ce job ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -147,7 +147,7 @@
   {
     "id": "76221",
     "isValid": "",
-    "question": "Quel est le retour le plus important que vous ayez jamais reçu ?",
+    "question": "Quel est le commentaire le plus marquant qu'on vous ait fait sur votre travail ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -163,7 +163,7 @@
   {
     "id": "76223",
     "isValid": "",
-    "question": "Que recherchez-vous en termes d'avantages sociaux?",
+    "question": "Que recherchez-vous en termes d'avantages sociaux ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -179,7 +179,7 @@
   {
     "id": "76305",
     "isValid": "",
-    "question": "Comment décririez-vous votre personnalité?",
+    "question": "Comment décririez-vous votre personnalité ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -187,7 +187,7 @@
   {
     "id": "76306",
     "isValid": "",
-    "question": "Comment se calmer quand on est stressé ?",
+    "question": "Comment faites-vous pour garder votre calme quand vous êtes stressé ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -267,7 +267,7 @@
   {
     "id": "76316",
     "isValid": "",
-    "question": "Comment gèrez-vous le conflit ?",
+    "question": "Comment gérez-vous le conflit ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -283,7 +283,7 @@
   {
     "id": "76318",
     "isValid": "",
-    "question": "Combien pouvez-vous soulever?",
+    "question": "Combien pouvez-vous soulever ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -331,7 +331,7 @@
   {
     "id": "76349",
     "isValid": "",
-    "question": "Quel est votre plan de sauvegarde professionnel ?",
+    "question": "Quel est votre plan B pour votre carrière ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -347,7 +347,7 @@
   {
     "id": "76351",
     "isValid": "",
-    "question": "Pourquoi avez-vous quitté votre ancien métier ?",
+    "question": "Pourquoi avez-vous quitté votre ancien emploi ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -379,7 +379,7 @@
   {
     "id": "76355",
     "isValid": "",
-    "question": "Comment démarrez-vous normalement un argumentaire de vente?",
+    "question": "Comment démarrez-vous normalement un argumentaire de vente ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -387,7 +387,7 @@
   {
     "id": "76356",
     "isValid": "",
-    "question": "Que dirait le service RH de votre dernier emploi à votre sujet ?",
+    "question": "Que dirait le service des ressources humaines de votre ancien employeur à votre sujet ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -395,7 +395,7 @@
   {
     "id": "76357",
     "isValid": "",
-    "question": "Quelle règle espérez-vous trouver dans le manuel de l'employé?",
+    "question": "Quelle règle espérez-vous trouver dans le manuel de l'employé ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -427,7 +427,7 @@
   {
     "id": "76362",
     "isValid": "",
-    "question": "Que pensez-vous des romances entre bureaux ?",
+    "question": "Que pensez-vous des relations amoureuses entre collègues ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -443,7 +443,7 @@
   {
     "id": "76364",
     "isValid": "",
-    "question": "Comment décririez-vous votre look ?",
+    "question": "C'est vendredi, la tenue décontractée est autorisée au bureau. Vous venez habillé comment ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -459,7 +459,7 @@
   {
     "id": "76368",
     "isValid": "",
-    "question": "Où devons-nous envoyer votre premier chèque de paie ?",
+    "question": "Sur quel compte doit-on verser votre premier salaire ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -467,7 +467,7 @@
   {
     "id": "76369",
     "isValid": "",
-    "question": "Quel exercice de consolidation d'équipe aimeriez-vous que nous mettions en oeuvre ?",
+    "question": "Quelle activité de cohésion d'équipe aimeriez-vous mettre en place ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -475,7 +475,7 @@
   {
     "id": "76370",
     "isValid": "",
-    "question": "Qu'espérez-vous trouver dans la salle de récréation du bureau?",
+    "question": "Qu'aimeriez-vous trouver dans l'espace détente du bureau ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -523,7 +523,7 @@
   {
     "id": "76411",
     "isValid": "",
-    "question": "Quelle est votre tenue de puissance idéale ?",
+    "question": "Dans quelle tenue vous sentez-vous le plus sûr de vous ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -579,7 +579,7 @@
   {
     "id": "76435",
     "isValid": "",
-    "question": "Où aimeriez-vous aller pour la retraite d'entreprise ?",
+    "question": "Où aimeriez-vous organiser le prochain séminaire d'entreprise ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -587,7 +587,7 @@
   {
     "id": "76436",
     "isValid": "",
-    "question": "Comment géreriez-vous les employés sans leur parler ?",
+    "question": "Comment dirigeriez-vous vos employés sans les prendre de haut ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -771,7 +771,7 @@
   {
     "id": "77273",
     "isValid": "",
-    "question": "Quelles caractéristiques espérez-vous voir dans les toilettes exécutives ?",
+    "question": "Quelles caractéristiques espérez-vous voir dans les toilettes de la direction ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -931,7 +931,7 @@
   {
     "id": "79300",
     "isValid": "",
-    "question": "Selon vous, quelle est votre compétence de base ?",
+    "question": "Selon vous, quelle est votre compétence principale ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -987,7 +987,7 @@
   {
     "id": "80078",
     "isValid": "",
-    "question": "Quelle est la chose la plus excitante à propos de l'avenir de notre industrie?",
+    "question": "Quelle est la chose la plus excitante à propos de l'avenir de notre industrie ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -1091,7 +1091,7 @@
   {
     "id": "76234",
     "isValid": "",
-    "question": "Vous découvrez que votre manager s'attribue le mérite de vos idées. Comment répondez-vous ?",
+    "question": "Vous découvrez que votre manager s'attribue le mérite de vos idées. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1115,7 +1115,7 @@
   {
     "id": "76237",
     "isValid": "",
-    "question": "Vous découvrez que votre collègue bavarde sur vous dans votre dos. Que leur dites-vous ?",
+    "question": "Vous découvrez que votre collègue bavarde sur vous dans votre dos. Que lui dites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1147,7 +1147,7 @@
   {
     "id": "76241",
     "isValid": "",
-    "question": "Le bureau est touché par une distorsion temporelle et tout le monde sauf vous se transforme en un bébé dinosaure. Comment répondez-vous ?",
+    "question": "Le bureau est touché par une distorsion temporelle et tout le monde sauf vous se transforme en un bébé dinosaure. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1187,7 +1187,7 @@
   {
     "id": "76394",
     "isValid": "",
-    "question": "Un collègue ne cesse de vous exclure de la commande du déjeuner de groupe. Que leur dites-vous ?",
+    "question": "Un collègue ne cesse de vous exclure de la commande du déjeuner de groupe. Que lui dites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1203,7 +1203,7 @@
   {
     "id": "76419",
     "isValid": "",
-    "question": "C'est le jour \"opposé\" (tout le monde inverse ses roles), et maintenant VOUS ÊTES le patron. Quel est votre premier décret ?",
+    "question": "C'est la journée des rôles inversés, et maintenant c'est VOUS le patron. Quel est votre premier décret ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1211,7 +1211,7 @@
   {
     "id": "76420",
     "isValid": "",
-    "question": "Vous avez pris l'agrafeuse et vous vous êtes accidentellement accroché les mains avec un collègue. Que faites-vous maintenant ?",
+    "question": "Vous avez voulu prendre l'agrafeuse et votre main a accidentellement frôlé celle d'un collègue. Que faites-vous maintenant ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1275,7 +1275,7 @@
   {
     "id": "76428",
     "isValid": "",
-    "question": "C'est l'heure d'une nouvelle signature e-mail. Quelle phrase inspirante se passe sous votre nom ?",
+    "question": "C'est l'heure d'une nouvelle signature e-mail. Quelle phrase inspirante mettez-vous sous votre nom ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1283,7 +1283,7 @@
   {
     "id": "76429",
     "isValid": "",
-    "question": "Debra a une cachette avec beaucoup de boissons alcoolisées dans le bureau. Que prenez-vous dans cette cachette ?",
+    "question": "Debra cache une réserve de super snacks dans son bureau. Que piquez-vous dedans ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1299,7 +1299,7 @@
   {
     "id": "76431",
     "isValid": "",
-    "question": "Kévin laisse à nouveau tomber les spoilers télévisés pendant un covoiturage. Comment se venger de Kévin ?",
+    "question": "Kévin recommence à spoiler des séries pendant le covoiturage. Comment se venger de Kévin ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1347,7 +1347,7 @@
   {
     "id": "76447",
     "isValid": "",
-    "question": "Votre manager vous envoie des SMS après les heures de travail. Que répondez-vous par SMS pour leur faire savoir que vous êtes en retard ?",
+    "question": "Votre manager vous envoie des SMS après les heures de travail. Que répondez-vous par SMS pour lui faire savoir que votre journée est terminée ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1355,7 +1355,7 @@
   {
     "id": "76449",
     "isValid": "",
-    "question": "Si votre clone essayait de prendre votre travail, comment pourrions-nous faire la différence entre vous et lui ?",
+    "question": "Si votre clone essayait de prendre votre travail, comment pourrions-nous faire la différence entre vous et votre double maléfique ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1363,7 +1363,7 @@
   {
     "id": "76450",
     "isValid": "",
-    "question": "Nous aimons voir notre bureau comme une équipe de braquage. Quel serait votre travail lors d'un braquage de banque ?",
+    "question": "Nous aimons voir notre bureau comme une équipe de braquage. Quel serait votre rôle lors d'un braquage de banque ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1379,7 +1379,7 @@
   {
     "id": "76452",
     "isValid": "",
-    "question": "Disons que votre collègue vous accuse d'un crime. Comment échapper aux autorités ?",
+    "question": "Disons que votre collègue vous fait accuser d'un crime à sa place. Comment échapper aux autorités ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1411,7 +1411,7 @@
   {
     "id": "76525",
     "isValid": "",
-    "question": "C'est la soirée karaoké d'entreprise ! La présence et le chant sont obligatoires. Quel est le nom de ta chanson préférée ?",
+    "question": "C'est la soirée karaoké d'entreprise ! La présence et le chant sont obligatoires. Quel est le nom de votre chanson préférée ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1451,7 +1451,7 @@
   {
     "id": "76532",
     "isValid": "",
-    "question": "Lors d'une journée team-building, vos collègues se rendent compte que votre confiance auprès d'eux est au plus bas. Que leur dites-vous ?",
+    "question": "Lors d'une journée team-building, l'exercice de confiance où l'on se laisse tomber en arrière a viré au désastre. C'est à votre tour de tomber. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1459,7 +1459,7 @@
   {
     "id": "76533",
     "isValid": "",
-    "question": "Étrange hypothèse... Que diriez-vous aux autorités fédérales s'ils commençaient à enquêter sur nos pratiques commerciales ?",
+    "question": "Étrange hypothèse... Que diriez-vous aux autorités fédérales si elles commençaient à enquêter sur nos pratiques commerciales ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1491,7 +1491,7 @@
   {
     "id": "76546",
     "isValid": "",
-    "question": "Supposons que ce soit votre dernier jour au bureau. Quels sont vos mots d'adieu lors de la réunion de toutes les entreprises ?",
+    "question": "Supposons que ce soit votre dernier jour au bureau. Quels sont vos mots d'adieu lors de la réunion générale de l'entreprise ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1531,7 +1531,7 @@
   {
     "id": "77000",
     "isValid": "",
-    "question": "Il y a quelque chose qui sonne sans cesse près du bureau de Frank. Comment répondez-vous ?",
+    "question": "Il y a quelque chose qui sonne sans cesse près du bureau de Frank. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1539,7 +1539,7 @@
   {
     "id": "77002",
     "isValid": "",
-    "question": "L'entreprise met en place une politique de code vestimentaire plus stricte. Comment répondez-vous ?",
+    "question": "L'entreprise met en place une politique de code vestimentaire plus stricte. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1547,7 +1547,7 @@
   {
     "id": "77003",
     "isValid": "",
-    "question": "Mathieu vient d'insinuer que votre présence sur les réseaux sociaux est \"un peu épicée\". Comment répondez-vous ?",
+    "question": "Mathieu vient d'insinuer que votre présence sur les réseaux sociaux est \"un peu épicée\". Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1571,7 +1571,7 @@
   {
     "id": "77071",
     "isValid": "",
-    "question": "Tout le monde au travail pense que vos idées sont terribles. Comment répondez-vous ?",
+    "question": "Tout le monde au travail pense que vos idées sont terribles. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1587,7 +1587,7 @@
   {
     "id": "77076",
     "isValid": "",
-    "question": "L'entreprise est à la recherche d'une nouvelle mascotte. Que suggérez-vous?",
+    "question": "L'entreprise est à la recherche d'une nouvelle mascotte. Que suggérez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1595,7 +1595,7 @@
   {
     "id": "77122",
     "isValid": "",
-    "question": "Votre responsable souhaite que vous rédigiez ses rapports pour lui. Comment répondez-vous ?",
+    "question": "Votre responsable souhaite que vous rédigiez ses rapports pour lui. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1611,7 +1611,7 @@
   {
     "id": "77124",
     "isValid": "",
-    "question": "Ted a été promu manager même si vous étiez le prochain en ligne. Comment répondez-vous ?",
+    "question": "Ted a été promu manager même si vous étiez le prochain sur la liste. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1619,7 +1619,7 @@
   {
     "id": "77125",
     "isValid": "",
-    "question": "Kévine robots à taille humaine qui ressemblent à vous et vos collègues sont livrés au bureau. Comment répondez-vous ?",
+    "question": "Trente robots à taille humaine qui ressemblent à vous et vos collègues sont livrés au bureau. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1635,7 +1635,7 @@
   {
     "id": "77205",
     "isValid": "",
-    "question": "Vous avez accidentellement petté dans un espace de bureau ouvert. Quelle est la meilleure chose à dire après le pet ?",
+    "question": "Vous avez accidentellement pété dans un open space. Quelle est la meilleure chose à dire après le pet ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1691,7 +1691,7 @@
   {
     "id": "77233",
     "isValid": "",
-    "question": "Comment allez-vous présenter le sous-marin de Kévin à la fête de vacances de l'entreprise ?",
+    "question": "Comment allez-vous faire mieux que le sandwich géant de Kévin à la fête de fin d'année de l'entreprise ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1707,7 +1707,7 @@
   {
     "id": "77235",
     "isValid": "",
-    "question": "Qu'avez-vous tweeté qui vous a amené à contacter les RH ?",
+    "question": "Qu'avez-vous tweeté pour finir convoqué aux RH ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1739,7 +1739,7 @@
   {
     "id": "77239",
     "isValid": "",
-    "question": "Baptiste, le clown du bureau, vous a piégé pour que vous vous asseyiez sur un coussin péteur. Tout le monde vous regarde. Comment répondez-vous ?",
+    "question": "Baptiste, le clown du bureau, vous a piégé pour que vous vous asseyiez sur un coussin péteur. Tout le monde vous regarde. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1763,7 +1763,7 @@
   {
     "id": "77242",
     "isValid": "",
-    "question": "Votre manager a été remplacé par un extraterrestre qui est un patron étonnamment bon. Comment répondez-vous ?",
+    "question": "Votre manager a été remplacé par un extraterrestre qui est un patron étonnamment bon. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1795,7 +1795,7 @@
   {
     "id": "77247",
     "isValid": "",
-    "question": "Baptiste, le clown du bureau, a volé tous les papiers toilettes dans les toilettes. Que faites-vous quand vous devez... vous savez quoi ?",
+    "question": "Baptiste, le clown du bureau, a volé tout le papier toilette. Que faites-vous quand vous devez... vous savez quoi ?",
     "round": "two",
     "round3Header": null,
     "x": true
@@ -1803,7 +1803,7 @@
   {
     "id": "77248",
     "isValid": "",
-    "question": "Quelle est la meilleure façon de partir de réunion sans se faire remarquer ?",
+    "question": "Quelle est la meilleure façon de faire une sieste en réunion sans se faire remarquer ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1851,7 +1851,7 @@
   {
     "id": "77254",
     "isValid": "",
-    "question": "Tyler dit qu'il est la personne la plus flexible du bureau. Comment ruiner tout son deal ?",
+    "question": "Tyler dit qu'il est la personne la plus flexible du bureau. Comment lui casser son délire ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1867,7 +1867,7 @@
   {
     "id": "77256",
     "isValid": "",
-    "question": "Pouvez-vous garder un secret ? Nous avons beaucoup d'informations protégées. Que faudrait-il pour que vous avouez tout à quelqu'un d'autre ?",
+    "question": "Pouvez-vous garder un secret ? Nous avons beaucoup d'informations protégées. Que faudrait-il pour que vous avouiez tout à quelqu'un d'autre ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1883,7 +1883,7 @@
   {
     "id": "77259",
     "isValid": "",
-    "question": "Votre manager vient dîner. Comment engager la conversation ?",
+    "question": "Votre manager vient dîner. Comment vous faire bien voir ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1899,7 +1899,7 @@
   {
     "id": "77262",
     "isValid": "",
-    "question": "Vous devrez passer par la sécurité tous les jours. Que trouverons-nous sur votre radiographie de votre corps ?",
+    "question": "Vous devrez passer par la sécurité tous les jours. Que trouverons-nous sur la radiographie de votre corps ?",
     "round": "two",
     "round3Header": null,
     "x": true
@@ -1907,7 +1907,7 @@
   {
     "id": "77263",
     "isValid": "",
-    "question": "Nous apprécions les \"good news\" par ici. Si on vous demande si vous en avez, que dites-vous ?",
+    "question": "Ici, nous aimons les mugs à message. Que dit le vôtre ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1915,7 +1915,7 @@
   {
     "id": "77264",
     "isValid": "",
-    "question": "Le patron s'ennuie... Quelle est la petite anecdote la plus intéressante que vous connaissiez ?",
+    "question": "La patronne s'ennuie... Quelle est la petite anecdote la plus intéressante que vous connaissiez ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1931,7 +1931,7 @@
   {
     "id": "77270",
     "isValid": "",
-    "question": "Lorsque nous prenons des photos de bureau, que feriez-vous si nous vous demandions d'en faire une idiote ?",
+    "question": "Lorsque nous prenons des photos de bureau, que feriez-vous si nous vous demandions d'en faire une rigolote ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1947,7 +1947,7 @@
   {
     "id": "77272",
     "isValid": "",
-    "question": "Pendant les vacances, nous aimons faire de la charité. Que seriez-vous prêt à donner ?",
+    "question": "Pendant les fêtes, nous aimons faire de la charité. Que seriez-vous prêt à donner ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1995,7 +1995,7 @@
   {
     "id": "77398",
     "isValid": "",
-    "question": "Tout le monde se dispute encore à propos de la salle de pause. Comment diffusez-vous la tension ?",
+    "question": "Tout le monde se dispute encore à propos de la saleté de la salle de pause. Comment désamorcez-vous la tension ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2011,7 +2011,7 @@
   {
     "id": "77418",
     "isValid": "",
-    "question": "Vous rencontrez votre manager dans un cadre non professionnel ! Donnez une salutation appropriée ?",
+    "question": "Vous rencontrez votre manager dans un cadre non professionnel ! Comment le saluez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2051,7 +2051,7 @@
   {
     "id": "77473",
     "isValid": "",
-    "question": "Candice a fait un excellent travail en organisant l'happy hour du bureau. Comment montrez-vous votre appréciation ?",
+    "question": "Candice a fait un excellent travail en organisant le pot du bureau. Comment la remerciez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2059,7 +2059,7 @@
   {
     "id": "77474",
     "isValid": "",
-    "question": "Nous savons tous les deux ce qui s'est passé. Expliquez-vous ?",
+    "question": "Nous savons tous les deux ce qui s'est passé. Expliquez-vous.",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2107,7 +2107,7 @@
   {
     "id": "77482",
     "isValid": "",
-    "question": "La discussion du club de lecture d'aujourd'hui s'échauffe. Comment contribuez-vous au discours ?",
+    "question": "La discussion du club de lecture d'aujourd'hui s'échauffe. Comment participez-vous au débat ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2147,7 +2147,7 @@
   {
     "id": "77724",
     "isValid": "",
-    "question": "Vous découvrez que quelqu'un a rendu la salle de bain inhospitalière. Comment répondez-vous ?",
+    "question": "Vous découvrez que quelqu'un a rendu les toilettes infréquentables. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2163,7 +2163,7 @@
   {
     "id": "77727",
     "isValid": "",
-    "question": "Un ordinateur effrayant a laissé de la vaisselle dans l'évier de la cuisine. Comment l'affronter sans l'exaspérer ?",
+    "question": "L'informaticien flippant a laissé de la vaisselle dans l'évier de la cuisine. Comment l'affronter sans le faire exploser ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2171,7 +2171,7 @@
   {
     "id": "77728",
     "isValid": "",
-    "question": "Baptiste, le clown du bureau, pleure doucement dans la salle de pause tout en remplissant des ballons d'eau. Comment répondez-vous ?",
+    "question": "Baptiste, le clown du bureau, pleure doucement dans la salle de pause tout en remplissant des ballons d'eau. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2179,7 +2179,7 @@
   {
     "id": "77735",
     "isValid": "",
-    "question": "Un client n'est pas satisfait de son service et devient furieux. Comment répondez-vous ?",
+    "question": "Un client n'est pas satisfait de son service et devient furieux. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2195,7 +2195,7 @@
   {
     "id": "77784",
     "isValid": "",
-    "question": "L'aigle massif terrorisant le bureau prend inévitablement notre plus petit collègue. Comment le sauveriez-vous ?",
+    "question": "L'aigle massif terrorisant le bureau finit par emporter notre plus petit collègue. Comment le sauveriez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2203,7 +2203,7 @@
   {
     "id": "77786",
     "isValid": "",
-    "question": "Votre soda sans calorie préféré est remplacé par une marque générique. Comment vous débrouillez-vous professionnellement à ce sujet ?",
+    "question": "Votre soda sans calorie préféré est remplacé par une marque générique. Comment piquez-vous une crise avec professionnalisme ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2219,7 +2219,7 @@
   {
     "id": "77788",
     "isValid": "",
-    "question": "Vous découvrez Mathieu postulant pour un nouvel emploi dans une entreprise concurrente. Comment répondez-vous ?",
+    "question": "Vous découvrez Mathieu postulant pour un nouvel emploi dans une entreprise concurrente. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2227,7 +2227,7 @@
   {
     "id": "77790",
     "isValid": "",
-    "question": "C'est la fête annuelle de l'entreprise. Qu'apportez-vous ?",
+    "question": "C'est le repas partagé annuel de l'entreprise. Qu'apportez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2243,7 +2243,7 @@
   {
     "id": "77849",
     "isValid": "",
-    "question": "C'est entre toi et Jerry pour la grande promotion. Que faites-vous pour vous assurer de l'obtenir ?",
+    "question": "C'est entre vous et Jerry pour la grande promotion. Que faites-vous pour vous assurer de l'obtenir ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2251,7 +2251,7 @@
   {
     "id": "77850",
     "isValid": "",
-    "question": "Tout le monde parle d'une émission de télévision que vous n'avez jamais vue. Vite, dis quelque chose de perspicace à propos de l'épisode d'hier soir !",
+    "question": "Tout le monde parle d'une émission de télévision que vous n'avez jamais vue. Vite, dites quelque chose de perspicace à propos de l'épisode d'hier soir !",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2259,7 +2259,7 @@
   {
     "id": "77851",
     "isValid": "",
-    "question": "Votre fiancé.e dit qu'il veut travailler ici aussi. Comment répondez-vous ?",
+    "question": "Votre moitié veut travailler ici aussi. Comment répondez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2275,7 +2275,7 @@
   {
     "id": "77853",
     "isValid": "",
-    "question": "Vous ne pouvez pas trouver la salle de bain le premier jour de travail. Que faites-vous ?",
+    "question": "Vous ne pouvez pas trouver les toilettes le premier jour de travail. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2283,7 +2283,7 @@
   {
     "id": "77854",
     "isValid": "",
-    "question": "Frank n'arrête pas d'écouter de la musique très forte pendant qu'il travaille. Comment répondez-vous ?",
+    "question": "Frank n'arrête pas d'écouter de la musique très forte pendant qu'il travaille. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2299,7 +2299,7 @@
   {
     "id": "77856",
     "isValid": "",
-    "question": "Vous voulez que vos collègues sachent que c'est votre anniversaire, mais d'une manière froide et subtile. Que faites-vous ?",
+    "question": "Vous voulez que vos collègues sachent que c'est votre anniversaire, mais d'une manière cool et subtile. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2307,7 +2307,7 @@
   {
     "id": "77897",
     "isValid": "",
-    "question": "Vous allez dans la salle de pause et découvrez que Jerry est assis à votre endroit préféré. Comment réagissez vous ?",
+    "question": "Vous allez dans la salle de pause et découvrez que Jerry est assis à votre endroit préféré. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": "",
     "x": false
@@ -2323,7 +2323,7 @@
   {
     "id": "77900",
     "isValid": "",
-    "question": "Vous avez accidentellement cassé le micro-ondes commun en arrachant la porte de ses gonds. Que faites-vous maintenant?",
+    "question": "Vous avez accidentellement cassé le micro-ondes commun en arrachant la porte de ses gonds. Que faites-vous maintenant ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2331,7 +2331,7 @@
   {
     "id": "77901",
     "isValid": "",
-    "question": "Vous avez reçu des informations selon lesquelles il y a des toilettes extrêmement luxueuse dans le bureau du PDG. Le PDG est en vacances. Que faites-vous ?",
+    "question": "Vous avez reçu des informations selon lesquelles il y a des toilettes extrêmement luxueuses dans le bureau du PDG. Le PDG est en vacances. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2371,7 +2371,7 @@
   {
     "id": "77907",
     "isValid": "",
-    "question": "Il y a une poissonnerie à côté, et nous n'avons plus de poisson dans le frigo ! Que faites-vous ?",
+    "question": "L'entreprise organise une grande friture de poisson, mais il n'y a plus de poisson ! Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2387,7 +2387,7 @@
   {
     "id": "77909",
     "isValid": "",
-    "question": "Vous avez référé quelqu'un à l'entreprise et il s'avère que c'est un désastre total ! Que faites-vous ?",
+    "question": "Vous avez recommandé quelqu'un à l'entreprise et il s'avère que c'est un désastre total ! Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2395,7 +2395,7 @@
   {
     "id": "77910",
     "isValid": "",
-    "question": "Votre superviseur vous donne une évaluation des performances qui est très basse. Comment répondez-vous ?",
+    "question": "Votre superviseur vous donne une évaluation des performances qui est très basse. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2419,7 +2419,7 @@
   {
     "id": "77914",
     "isValid": "",
-    "question": "Vous arrivez pour travailler pour la journée et découvrez un scooter rose métallisé garé à votre place réservée ! Comment réagissez-vous ?",
+    "question": "Vous arrivez au travail et découvrez un scooter rose métallisé garé à votre place réservée ! Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2427,7 +2427,7 @@
   {
     "id": "77915",
     "isValid": "",
-    "question": "Votre casque a été recouvert de gelée de raisin par le farceur du bureau. Comment répondez-vous ?",
+    "question": "Votre casque a été recouvert de gelée de raisin par le farceur du bureau. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2443,7 +2443,7 @@
   {
     "id": "77917",
     "isValid": "",
-    "question": "Votre manager vous a donné la voiture de la société pour le week-end et vous l'avez totalement détruite. Qu'est ce que vous faites après?",
+    "question": "Votre manager vous a donné la voiture de la société pour le week-end et vous l'avez totalement détruite. Que faites-vous ensuite ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2451,7 +2451,7 @@
   {
     "id": "77918",
     "isValid": "",
-    "question": "Un collègue s'est attribué votre travail ! Comment répondez-vous ?",
+    "question": "Un collègue vous a piqué une vente durement gagnée ! Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2459,7 +2459,7 @@
   {
     "id": "77919",
     "isValid": "",
-    "question": "C'était à votre tour de faire la vaisselle de l'entreprise, mais vous n'avez pas le temps pendant toute la journée. Que faites-vous ?",
+    "question": "C'était à votre tour de lancer le lave-vaisselle de l'entreprise, mais vous avez déjà fini votre journée. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2515,7 +2515,7 @@
   {
     "id": "77951",
     "isValid": "",
-    "question": "Il y a une période \"d'initiation\" obligatoire pour les nouvelles embauches. Quel surnom péjoratif préférez-vous ?",
+    "question": "Il y a une période \"d'initiation\" obligatoire pour les nouvelles recrues. Quel surnom ridicule préférez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": true
@@ -2555,7 +2555,7 @@
   {
     "id": "78080",
     "isValid": "",
-    "question": "Vous décidez de jouer à la marrelle dans l'entrprise. Que dites-vous au PDG ?",
+    "question": "Vous décidez de sécher le travail. Que faites-vous à la place ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2587,7 +2587,7 @@
   {
     "id": "78119",
     "isValid": "",
-    "question": "Une catastrophe naturelle a frappé et les services d'urgence ne peuvent pas atteindre le bureau. Comment répondez-vous ?",
+    "question": "Une catastrophe naturelle a frappé et les services d'urgence ne peuvent pas atteindre le bureau. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2603,7 +2603,7 @@
   {
     "id": "78126",
     "isValid": "",
-    "question": "Tout le monde se chahute dans l'entreprise. Que faites-vous ?",
+    "question": "La fête de fin d'année de l'entreprise commence à dégénérer. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2627,7 +2627,7 @@
   {
     "id": "78131",
     "isValid": "",
-    "question": "La cafetière du bureau est devenue sensible et terrorise le personnel avec un décaféiné brûlant. Que faites-vous ?",
+    "question": "La cafetière du bureau a pris conscience d'elle-même et terrorise le personnel avec un décaféiné brûlant. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2699,7 +2699,7 @@
   {
     "id": "78289",
     "isValid": "",
-    "question": "Les gens ont remarqué que vous parcouriez les médias sociaux du nouveau partenaire de votre ex pendant les heures de travail. Comment vous expliquez vous ?",
+    "question": "Les gens ont remarqué que vous parcouriez les médias sociaux du nouveau partenaire de votre ex pendant les heures de travail. Comment vous expliquez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2715,7 +2715,7 @@
   {
     "id": "78297",
     "isValid": "",
-    "question": "Vous voyez Frank prendre quelque chose dans la poubelle et le manger. Comment répondez-vous ?",
+    "question": "Vous voyez Frank prendre quelque chose dans la poubelle et le manger. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2723,7 +2723,7 @@
   {
     "id": "78298",
     "isValid": "",
-    "question": "Vous voyez des collègues quitter ensemble la même cabine de toilette. Comment répondez-vous ?",
+    "question": "Vous voyez des collègues quitter ensemble la même cabine de toilette. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": true
@@ -2739,7 +2739,7 @@
   {
     "id": "78470",
     "isValid": "",
-    "question": "Michel, le fantôme du bureau, hante votre cabine. Comment réagissez-vous ?",
+    "question": "Michel, le fantôme du bureau, hante votre bureau. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2747,7 +2747,7 @@
   {
     "id": "78471",
     "isValid": "",
-    "question": "Vous êtes en charge de la conception des uniformes pour le jeu de softball de l'entreprise. Que se passe-t-il sur ce maillot ?",
+    "question": "Vous êtes en charge de la conception des uniformes pour l'équipe de softball de l'entreprise. Que voit-on sur le maillot ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2771,7 +2771,7 @@
   {
     "id": "78475",
     "isValid": "",
-    "question": "La nouvelle recrue a l'air super cool. Que faites-vous pour qu'il se sente le bienvenu au bureau ?",
+    "question": "La nouvelle recrue a l'air super cool. Que faites-vous pour qu'elle se sente la bienvenue au bureau ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2787,7 +2787,7 @@
   {
     "id": "78477",
     "isValid": "",
-    "question": "Debra et ses quatre furets veulent faire du covoiturage pour travailler avec vous. Comment répondez-vous ?",
+    "question": "Debra et ses quatre furets veulent faire du covoiturage avec vous pour aller au travail. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2827,7 +2827,7 @@
   {
     "id": "78647",
     "isValid": "",
-    "question": "Votre manager vous laisse partir et vous demande de former votre remplaçant ! Comment réagissez-vous ?",
+    "question": "Votre manager vous licencie et vous demande de former votre remplaçant ! Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2835,7 +2835,7 @@
   {
     "id": "78648",
     "isValid": "",
-    "question": "Le bureau est actuellement en train de bruler, mais vous avez besoin d'un dossier important. Que faites-vous ?",
+    "question": "Le bureau est en pleine fumigation, mais vous avez besoin d'un dossier important. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2859,7 +2859,7 @@
   {
     "id": "78651",
     "isValid": "",
-    "question": "Votre collègue veut prendre la parole lors d'une réunion importante. Comment l'aidez-vous ?",
+    "question": "Votre collègue perd ses moyens lors d'une réunion importante. Comment l'aidez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2867,7 +2867,7 @@
   {
     "id": "78652",
     "isValid": "",
-    "question": "Le bureau déménage en Normandie, mais vous avez horreur de la pluie. Comment répondez-vous ?",
+    "question": "Le bureau déménage en Normandie, mais vous avez horreur de la pluie. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2875,7 +2875,7 @@
   {
     "id": "78653",
     "isValid": "",
-    "question": "Votre tasse personnelle manque dans la kitchenette du bureau ! Quelle est votre prochaine étape ?",
+    "question": "Votre tasse personnelle a disparu de la kitchenette du bureau ! Quelle est votre prochaine étape ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2899,7 +2899,7 @@
   {
     "id": "78657",
     "isValid": "",
-    "question": "Nick, le coupon-er extrême, a volé votre flyer pour 20 % de réduction à la pizzeria locale. Que faites-vous ?",
+    "question": "Nick, l'accro aux bons de réduction, a volé votre flyer pour 20 % de réduction à la pizzeria locale. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2931,7 +2931,7 @@
   {
     "id": "78661",
     "isValid": "",
-    "question": "Vous allez jouer au golf avec le PDG et vous l'attrapez accidentellement en train de tricher. Que faites-vous ?",
+    "question": "Vous allez jouer au golf avec le PDG et vous le surprenez accidentellement en train de tricher. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2947,7 +2947,7 @@
   {
     "id": "78797",
     "isValid": "",
-    "question": "Un monolithe d'obsidienne qui bourdonne sans cesse est apparu dans la salle de repos. Comment répondez-vous ?",
+    "question": "Un monolithe d'obsidienne qui bourdonne sans cesse est apparu dans la salle de repos. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2979,7 +2979,7 @@
   {
     "id": "78867",
     "isValid": "",
-    "question": "Nous avons deux RH. Une maman RH et un papa RH. Comment devrions-nous décider lequel a la garde de vous ?",
+    "question": "Nous avons deux RH. Une maman RH et un papa RH. Comment devrions-nous décider lequel obtient votre garde ?",
     "round": "two",
     "round3Header": null,
     "x": true
@@ -2987,7 +2987,7 @@
   {
     "id": "78952",
     "isValid": "",
-    "question": "Vous remarquez qu'un collègue part de son bureau à midi. Que faites-vous ?",
+    "question": "Vous remarquez qu'un collègue vide son bureau en plein milieu de la journée. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2995,7 +2995,7 @@
   {
     "id": "78958",
     "isValid": "",
-    "question": "Votre manager vous informe que le nouveau PDG est en train d'être élu par le conseil d'administration de l'entreprise. Comment réagissez-vous ?",
+    "question": "Votre manager vous informe que le PDG est en train d'être destitué par le conseil d'administration de l'entreprise. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3003,7 +3003,7 @@
   {
     "id": "78959",
     "isValid": "",
-    "question": "Vous avez trop dormi après une nuit de bowling extrême. Votre patron vous appelle et vous demande pourquoi vous êtes en retard. Que leur dites-vous ?",
+    "question": "Vous avez trop dormi après une nuit de bowling extrême. Votre patron vous appelle et vous demande pourquoi vous êtes en retard. Que lui dites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3043,7 +3043,7 @@
   {
     "id": "79121",
     "isValid": "",
-    "question": "Félicitation, vous travaillez maintenant dans le bureau dans le coin de la salle, une place tant convoitée ! Comment célébrez-vous?",
+    "question": "Félicitations, vous travaillez maintenant dans le bureau dans le coin de la salle, une place tant convoitée ! Comment fêtez-vous ça ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3083,7 +3083,7 @@
   {
     "id": "79173",
     "isValid": "",
-    "question": "Vous venez de rentrer de grandes vacances. Quel souvenir avez-vous ramené pour vos collègues ?",
+    "question": "Vous venez de rentrer de super vacances. Quel souvenir avez-vous ramené pour vos collègues ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3099,7 +3099,7 @@
   {
     "id": "79180",
     "isValid": "",
-    "question": "Vous arrivez au bureau et il y a un oiseau assis à votre bureau, faisant calmement votre travail. Comment répondez-vous ?",
+    "question": "Vous arrivez au bureau et il y a un oiseau assis à votre bureau, faisant calmement votre travail. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3123,7 +3123,7 @@
   {
     "id": "79309",
     "isValid": "",
-    "question": "Chaque jour cette semaine, le PDG vous a offert, et à vous seul, une sucette. Comment répondez-vous ?",
+    "question": "Chaque jour cette semaine, le PDG vous a offert, et à vous seul, une sucette. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3139,7 +3139,7 @@
   {
     "id": "79311",
     "isValid": "",
-    "question": "Tout le monde s'est vu offrir un bonus de vacances sauf vous. Comment réagissez-vous ?",
+    "question": "Tout le monde s'est vu offrir une prime de fin d'année sauf vous. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3155,7 +3155,7 @@
   {
     "id": "79314",
     "isValid": "",
-    "question": "L'entreprise a licencié le personnel de garde et mis en place un tableau des corvées. Comment répondez-vous ?",
+    "question": "L'entreprise a licencié le personnel de ménage et mis en place un tableau des corvées. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3163,7 +3163,7 @@
   {
     "id": "79315",
     "isValid": "",
-    "question": "L'affreux fils du PDG est maintenant votre supérieur direct. Comment répondez-vous ?",
+    "question": "L'affreux fils du PDG est maintenant votre supérieur direct. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3171,7 +3171,7 @@
   {
     "id": "79316",
     "isValid": "",
-    "question": "Tout le monde au bureau s'est fait pousser une moustache de manière inattendue. Comment répondez-vous ?",
+    "question": "Tout le monde au bureau s'est fait pousser une moustache de manière inattendue. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3179,7 +3179,7 @@
   {
     "id": "79317",
     "isValid": "",
-    "question": "L'énorme collection de jouets de bureau de Kévin empiète sur votre espace. Comment répondez-vous ?",
+    "question": "L'énorme collection de jouets de bureau de Kévin empiète sur votre espace. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3187,7 +3187,7 @@
   {
     "id": "79318",
     "isValid": "",
-    "question": "Tout le monde au bureau est soudainement pieds nus. Comment répondez-vous ?",
+    "question": "Tout le monde au bureau est soudainement pieds nus. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3195,7 +3195,7 @@
   {
     "id": "79319",
     "isValid": "",
-    "question": "Pour favoriser la santé et le bien-être, les chaises de chacun ont été remplacées par des balles gonflables géantes. Comment répondez-vous ?",
+    "question": "Pour favoriser la santé et le bien-être, les chaises de chacun ont été remplacées par des balles gonflables géantes. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3211,7 +3211,7 @@
   {
     "id": "79525",
     "isValid": "",
-    "question": "Le vendredi, tout crime est légal au bureau. Qu'est ce que vous allez faire?",
+    "question": "Le vendredi, tout crime est légal au bureau. Qu'allez-vous faire ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3219,7 +3219,7 @@
   {
     "id": "79526",
     "isValid": "",
-    "question": "Si une meute de chiens errants arrivait au bureau, comment établiriez-vous la domination ?",
+    "question": "Si une meute de chiens errants arrivait au bureau, comment leur montreriez-vous qui commande ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3227,7 +3227,7 @@
   {
     "id": "79529",
     "isValid": "",
-    "question": "Vous vous perdez dans les bois pendant la retraite de l'entreprise. Quel est votre premier pas ?",
+    "question": "Vous vous perdez dans les bois pendant le séminaire de l'entreprise. Que faites-vous en premier ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3251,7 +3251,7 @@
   {
     "id": "79585",
     "isValid": "",
-    "question": "C'est halloween! Quel costume portez-vous au bureau ?",
+    "question": "C'est Halloween ! Quel costume portez-vous au bureau ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3259,7 +3259,7 @@
   {
     "id": "79586",
     "isValid": "",
-    "question": "Quelqu'un a remplacé toutes les bonnes collations du bureau par des collations sans alcools. Comment réagissez-vous ?",
+    "question": "Quelqu'un a remplacé toutes les bonnes collations du bureau par des collations saines. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3275,7 +3275,7 @@
   {
     "id": "80086",
     "isValid": "",
-    "question": "Vous avez accidentellement été copié sur un e-mail contenant des informations sensibles. Comment répondez-vous ?",
+    "question": "Vous avez accidentellement été mis en copie d'un e-mail contenant des informations sensibles. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3283,7 +3283,7 @@
   {
     "id": "80087",
     "isValid": "",
-    "question": "Nous sommes un bureau cool. Qu'est-ce qu'on devrait faire pour rendre le travail amusant pour vous ?",
+    "question": "Nous sommes un bureau cool. Quel truc génial devrait-on acheter pour rendre le travail amusant pour vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3307,7 +3307,7 @@
   {
     "id": "80090",
     "isValid": "",
-    "question": "Un collègue lors d'une vidéoconférence pense que sa caméra est éteinte et s'est curé le nez. Comment répondez-vous ?",
+    "question": "Un collègue lors d'une vidéoconférence pense que sa caméra est éteinte et se cure le nez. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3363,7 +3363,7 @@
   {
     "id": "80183",
     "isValid": "",
-    "question": "Kévin n'arrête pas de vous interrompre pour vous montrer des vidéos virales de chatons. Comment répondez-vous ?",
+    "question": "Kévin n'arrête pas de vous interrompre pour vous montrer des vidéos virales de chatons. Comment réagissez-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3379,7 +3379,7 @@
   {
     "id": "80185",
     "isValid": "",
-    "question": "On distribue à manger au pique-nique de l'entreprise ! Que voulez-vous voir dans votre sac pour le repas de cette sortie ?",
+    "question": "On distribue des goodies au pique-nique de l'entreprise ! Que voulez-vous trouver dans votre sac ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3413,7 +3413,7 @@
     "isValid": "",
     "question": "Université de {{BLANK}}\n\nMajeure en {{BLANK}}",
     "round": "three",
-    "round3Header": "Education",
+    "round3Header": "Formation",
     "x": false
   },
   {
@@ -3421,7 +3421,7 @@
     "isValid": "",
     "question": "{{BLANK}}\n@\n{{BLANK}}.com",
     "round": "three",
-    "round3Header": "Contact Info",
+    "round3Header": "Coordonnées",
     "x": false
   },
   {
@@ -3429,7 +3429,7 @@
     "isValid": "",
     "question": "A travaillé chez {{BLANK}} Inc.\n\nAgent en chef de/du {{BLANK}}",
     "round": "three",
-    "round3Header": "Former Employer",
+    "round3Header": "Ancien employeur",
     "x": false
   },
   {
@@ -3437,7 +3437,7 @@
     "isValid": "",
     "question": "Maîtrise de {{BLANK}} et {{BLANK}}",
     "round": "three",
-    "round3Header": "Relevant Skills",
+    "round3Header": "Compétences clés",
     "x": false
   },
   {
@@ -3445,7 +3445,7 @@
     "isValid": "",
     "question": "À temps partiel {{BLANK}}\n\nÀ temps plein {{BLANK}}",
     "round": "three",
-    "round3Header": "Work Experience",
+    "round3Header": "Expérience professionnelle",
     "x": false
   },
   {
@@ -3453,7 +3453,7 @@
     "isValid": "",
     "question": "{{BLANK}} du mois\n\n{{BLANK}} de l'année",
     "round": "three",
-    "round3Header": "Awards and Achievements",
+    "round3Header": "Prix et distinctions",
     "x": false
   },
   {
@@ -3461,7 +3461,7 @@
     "isValid": "",
     "question": "Membre de la Société {{BLANK}}\n\nProfessionnel {{BLANK}}",
     "round": "three",
-    "round3Header": "Personal Accomplishments",
+    "round3Header": "Réussites personnelles",
     "x": false
   },
   {
@@ -3469,13 +3469,13 @@
     "isValid": "",
     "question": "Invité {{BLANK}} à la conférence {{BLANK}}",
     "round": "three",
-    "round3Header": "Conference Appearances",
+    "round3Header": "Conférences",
     "x": false
   },
   {
     "id": "76396",
     "isValid": "",
-    "question": "A joué le rôle {{BLANK}}\n\ndans le film : Les seigneur des {{BLANK}}\"",
+    "question": "A joué le rôle {{BLANK}}\n\ndans le film : Les Seigneurs des {{BLANK}}",
     "round": "three",
     "round3Header": "Sports",
     "x": false
@@ -3485,7 +3485,7 @@
     "isValid": "",
     "question": "Concours remporté {{BLANK}}\n\nPseudo : \"Le {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Fun Facts",
+    "round3Header": "Le saviez-vous ?",
     "x": false
   },
   {
@@ -3493,7 +3493,7 @@
     "isValid": "",
     "question": "Parle couramment le {{BLANK}}\n\nA étudié à l'Académie de {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3501,7 +3501,7 @@
     "isValid": "",
     "question": "Diplôme honorifique en {{BLANK}}\n\nRésidence à l'Institut {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Honors",
+    "round3Header": "Distinctions spéciales",
     "x": false
   },
   {
@@ -3517,7 +3517,7 @@
     "isValid": "",
     "question": "A fondé la fondation {{BLANK}} pour {{BLANK}}",
     "round": "three",
-    "round3Header": "Charity",
+    "round3Header": "Bénévolat caritatif",
     "x": false
   },
   {
@@ -3525,7 +3525,7 @@
     "isValid": "",
     "question": "Stagiaire aux cabinets d'avocats de {{BLANK}} & {{BLANK}}",
     "round": "three",
-    "round3Header": "Legal Experience",
+    "round3Header": "Expérience juridique",
     "x": false
   },
   {
@@ -3533,7 +3533,7 @@
     "isValid": "",
     "question": "Vérifié sur {{BLANK}}.com\n\nDevenu viral après {{BLANK}}",
     "round": "three",
-    "round3Header": "Social Media",
+    "round3Header": "Réseaux sociaux",
     "x": false
   },
   {
@@ -3541,7 +3541,7 @@
     "isValid": "",
     "question": "Appelez s'il vous plaît:\nProfesseur {{BLANK}}\n\nS'il vous plaît NE PAS appeler:\n{{BLANK}} Johnson",
     "round": "three",
-    "round3Header": "References",
+    "round3Header": "Références",
     "x": false
   },
   {
@@ -3549,15 +3549,15 @@
     "isValid": "",
     "question": "A étudié à {{BLANK}}\n\nA inventé \"Poulet & {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Culinary Experience",
+    "round3Header": "Expérience culinaire",
     "x": false
   },
   {
     "id": "76563",
     "isValid": "",
-    "question": "Elu maire de {{BLANK}}\n\nRappelé en raison de {{BLANK}}",
+    "question": "Élu maire de {{BLANK}}\n\nRappelé en raison de {{BLANK}}",
     "round": "three",
-    "round3Header": "Civic Service",
+    "round3Header": "Engagement citoyen",
     "x": false
   },
   {
@@ -3565,7 +3565,7 @@
     "isValid": "",
     "question": "A reçu la médaille d'excellence de {{BLANK}} en {{BLANK}}",
     "round": "three",
-    "round3Header": "Meritorious Conduct",
+    "round3Header": "Conduite exemplaire",
     "x": false
   },
   {
@@ -3573,13 +3573,13 @@
     "isValid": "",
     "question": "123 {{BLANK}} Rue\n\n{{BLANK}} Ville, États-Unis",
     "round": "three",
-    "round3Header": "Mailing Address",
+    "round3Header": "Adresse postale",
     "x": false
   },
   {
     "id": "76566",
     "isValid": "",
-    "question": "Manager sur le projet {{BLANK}}\n\nManager dans l'entrprise {{BLANK}}",
+    "question": "Manager sur le projet {{BLANK}}\n\nManager dans l'entreprise {{BLANK}}",
     "round": "three",
     "round3Header": "Leadership",
     "x": false
@@ -3589,15 +3589,15 @@
     "isValid": "",
     "question": "{{BLANK}}-orienté\n\nAmoureux de {{BLANK}}",
     "round": "three",
-    "round3Header": "Personal Background",
+    "round3Header": "Profil personnel",
     "x": false
   },
   {
     "id": "76568",
     "isValid": "",
-    "question": "{{BLANK}} Analyste\n\nA écrit un livre sûr {{BLANK}}",
+    "question": "{{BLANK}} Analyste\n\nA écrit un livre sur {{BLANK}}",
     "round": "three",
-    "round3Header": "Research",
+    "round3Header": "Recherche",
     "x": false
   },
   {
@@ -3605,7 +3605,7 @@
     "isValid": "",
     "question": "Bénévole à \n\"Gros {{BLANK}}, Petit {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Volunteer Work",
+    "round3Header": "Bénévolat",
     "x": false
   },
   {
@@ -3613,7 +3613,7 @@
     "isValid": "",
     "question": "J'ai appris à {{BLANK}} à l'aide de {{BLANK}}",
     "round": "three",
-    "round3Header": "Teaching Experience",
+    "round3Header": "Expérience d'enseignement",
     "x": false
   },
   {
@@ -3621,7 +3621,7 @@
     "isValid": "",
     "question": "{{BLANK}} augmenté de 15 %\n\nRéduit significativement {{BLANK}}",
     "round": "three",
-    "round3Header": "Performance",
+    "round3Header": "Résultats",
     "x": false
   },
   {
@@ -3629,23 +3629,23 @@
     "isValid": "",
     "question": "A participé au concours de bureaux organisés : \"{{BLANK}} Concours\"\n\nS'est inscrit au club \"{{BLANK}} vendredis\"",
     "round": "three",
-    "round3Header": "Morale Building",
+    "round3Header": "Cohésion d'équipe",
     "x": false
   },
   {
     "id": "76578",
     "isValid": "",
-    "question": "Discours d'entrprise prononcé :\n\"Comment {{BLANK}} un {{BLANK}}\"",
+    "question": "Discours d'entreprise prononcé :\n\"Comment {{BLANK}} un {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Conferences",
+    "round3Header": "Conférences",
     "x": false
   },
   {
     "id": "76605",
     "isValid": "",
-    "question": "Préfère être en payé en {{BLANK}}\n\nDoit travailler à côté de {{BLANK}}",
+    "question": "Préfère être payé en {{BLANK}}\n\nDoit travailler à côté de {{BLANK}}",
     "round": "three",
-    "round3Header": "Additional Demands",
+    "round3Header": "Exigences supplémentaires",
     "x": false
   },
   {
@@ -3653,7 +3653,7 @@
     "isValid": "",
     "question": "Invité fréquent sur le podcast \"{{BLANK}} et {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Media Training",
+    "round3Header": "Formation aux médias",
     "x": false
   },
   {
@@ -3661,7 +3661,7 @@
     "isValid": "",
     "question": "Nommé \"Meilleur {{BLANK}}\" par {{BLANK}} Magazine",
     "round": "three",
-    "round3Header": "Accolades",
+    "round3Header": "Récompenses",
     "x": false
   },
   {
@@ -3669,7 +3669,7 @@
     "isValid": "",
     "question": "{{BLANK}} Certifié par l'American {{BLANK}} Society",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3677,7 +3677,7 @@
     "isValid": "",
     "question": "Médaille de {{BLANK}} pour l'héroïque {{BLANK}}",
     "round": "three",
-    "round3Header": "Honors",
+    "round3Header": "Distinctions",
     "x": false
   },
   {
@@ -3685,7 +3685,7 @@
     "isValid": "",
     "question": "Parle couramment {{BLANK}}\n\nEt conversationnellement {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3693,7 +3693,7 @@
     "isValid": "",
     "question": "{{BLANK}} le matin\n\n{{BLANK}} la nuit",
     "round": "three",
-    "round3Header": "Personal Motto",
+    "round3Header": "Devise personnelle",
     "x": false
   },
   {
@@ -3701,7 +3701,7 @@
     "isValid": "",
     "question": "Serveur au restaurant \"{{BLANK}} & {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Work Experience",
+    "round3Header": "Expérience professionnelle",
     "x": false
   },
   {
@@ -3709,7 +3709,7 @@
     "isValid": "",
     "question": "A joué le rôle de \"{{BLANK}}\" dans [i]{{BLANK}} la comédie musicale ![/i]",
     "round": "three",
-    "round3Header": "Performing Arts",
+    "round3Header": "Arts du spectacle",
     "x": false
   },
   {
@@ -3717,7 +3717,7 @@
     "isValid": "",
     "question": "{{BLANK}} dans les rues\n\n{{BLANK}} dans les feuilles",
     "round": "three",
-    "round3Header": "Personal Character",
+    "round3Header": "Personnalité",
     "x": true
   },
   {
@@ -3725,7 +3725,7 @@
     "isValid": "",
     "question": "A vendu le plus {{BLANK}} pour les {{BLANK}} Scouts",
     "round": "three",
-    "round3Header": "Volunteer Work",
+    "round3Header": "Bénévolat",
     "x": false
   },
   {
@@ -3733,15 +3733,15 @@
     "isValid": "",
     "question": "Promu en tant que {{BLANK}}\n\naprès 3 ans de {{BLANK}}",
     "round": "three",
-    "round3Header": "Job History",
+    "round3Header": "Parcours professionnel",
     "x": false
   },
   {
     "id": "78633",
     "isValid": "",
-    "question": "Pilote {{BLANK}} licencié\n\nCollectionneur de {{BLANK}} rares",
+    "question": "Pilote {{BLANK}} breveté\n\nCollectionneur de {{BLANK}} rares",
     "round": "three",
-    "round3Header": "Hobbies",
+    "round3Header": "Loisirs",
     "x": false
   },
   {
@@ -3749,7 +3749,7 @@
     "isValid": "",
     "question": "Assistant du professeur {{BLANK}}\n\nA l'école des Beaux {{BLANK}}",
     "round": "three",
-    "round3Header": "Assistant Teacher",
+    "round3Header": "Assistant pédagogique",
     "x": false
   },
   {
@@ -3757,15 +3757,15 @@
     "isValid": "",
     "question": "A dirigé {{BLANK}} à l'école {{BLANK}}",
     "round": "three",
-    "round3Header": "School Leadership",
+    "round3Header": "Responsabilités scolaires",
     "x": false
   },
   {
     "id": "78672",
     "isValid": "",
-    "question": "{{BLANK}} mention très bien\nElu meilleur {{BLANK}}",
+    "question": "{{BLANK}} mention très bien\nÉlu meilleur {{BLANK}}",
     "round": "three",
-    "round3Header": "School Honors",
+    "round3Header": "Distinctions scolaires",
     "x": false
   },
   {
@@ -3773,13 +3773,13 @@
     "isValid": "",
     "question": "{{BLANK}} sauvage entraîné à {{BLANK}}",
     "round": "three",
-    "round3Header": "Wildlife Experience",
+    "round3Header": "Expérience animalière",
     "x": false
   },
   {
     "id": "78674",
     "isValid": "",
-    "question": "A inventé {{BLANK}}\nA arretté {{BLANK}}",
+    "question": "A inventé {{BLANK}}\nA arrêté {{BLANK}}",
     "round": "three",
     "round3Header": "Innovation",
     "x": false
@@ -3789,7 +3789,7 @@
     "isValid": "",
     "question": "A peint {{BLANK}}\nAvec une compétence accrue pour {{BLANK}}",
     "round": "three",
-    "round3Header": "Artistry",
+    "round3Header": "Talents artistiques",
     "x": false
   },
   {
@@ -3797,7 +3797,7 @@
     "isValid": "",
     "question": "Diplômé {{BLANK}} sans mention\n\nMaster en {{BLANK}}-ologie",
     "round": "three",
-    "round3Header": "Academic Excellence",
+    "round3Header": "Excellence académique",
     "x": false
   },
   {
@@ -3805,15 +3805,15 @@
     "isValid": "",
     "question": "A inventé l'expression \"Eh bien, {{BLANK}} est {{BLANK}} !\"",
     "round": "three",
-    "round3Header": "Fun Facts",
+    "round3Header": "Le saviez-vous ?",
     "x": false
   },
   {
     "id": "78949",
     "isValid": "",
-    "question": "A coaché ​​un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}",
+    "question": "A coaché un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}",
     "round": "three",
-    "round3Header": "Mentorship",
+    "round3Header": "Mentorat",
     "x": false
   }
 ]
