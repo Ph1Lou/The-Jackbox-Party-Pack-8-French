@@ -55,14 +55,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "Je parle d'un gentleman allemand. Ok, je vais juste vous le dire... c'est David Hasselhoff. Non ! Je rigole ! Ne tapez pas Hasselhoff."
+   "s": "Je parle d'un gentleman allemand. Ok, je vais juste vous le dire... c'est David Hasselhoff. Non ! Je rigole ! Ne tapez pas \"Hasselhoff\"."
   },
   {
    "t": "B",
@@ -73,7 +73,7 @@
    "t": "A",
    "v": "clues_1_clue",
    "n": "ClueAudio1",
-   "s": "Parmi ses œuvres les plus célèbres figurent la Symphonie n° 9 et la [i]Sonate au clair de lune[/i]"
+   "s": "Parmi ses œuvres les plus célèbres figurent la Symphonie n° 9 et la [i]Sonate au clair de lune[/i]."
   },
   {
    "t": "B",
@@ -109,14 +109,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Il existe une série de films sur un adorable saint-bernard qui porte le même nom que lui. La qualité des années 90s est au rendez-vous."
+   "s": "Il existe une série de films sur un adorable saint-bernard qui porte le même nom que lui. La qualité des années 90 est au rendez-vous."
   },
   {
    "t": "B",

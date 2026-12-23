@@ -55,7 +55,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -98,7 +98,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

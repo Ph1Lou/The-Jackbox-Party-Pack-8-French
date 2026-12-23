@@ -72,11 +72,11 @@
    "t": "A",
    "v": "clues_1_clue",
    "n": "ClueAudio1",
-   "s": "Ne me drapez pas dans du polyester. Bah !"
+   "s": "Ne me drapez pas de polyester. Bah !"
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -98,7 +98,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
@@ -120,14 +120,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Ce tissu est doux et lisse, parfait pour les rideaux ou les capes. Oh, comme j'ai envie de frôler tendrement ses poils ras contre mes joues tranchées !"
+   "s": "Ce tissu est doux et lisse, parfait pour les rideaux ou les capes. Oh, comme j'aimerais m'en draper, toutes tranches confondues !"
   },
   {
    "t": "B",

@@ -72,7 +72,7 @@
                "text":"Argentine"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"76584",
          "isValid":"",
@@ -180,7 +180,18 @@
                   "Paques"
                ],
                "hint":"Pour celle-ci, vous mangez beaucoup de chocolats.",
-               "text":"Pâques"
+               "text":"Lundi de Pâques"
+            },
+            {
+               "altSpellings":[
+                  "8 mai",
+                  "Le 8 mai",
+                  "Fête de la victoire",
+                  "Victoire 1945",
+                  "Commémoration de la victoire du 8 mai 1945"
+               ],
+               "hint":"On commémore la fin de la Seconde Guerre mondiale en Europe.",
+               "text":"Victoire du 8 mai 1945"
             },
             {
                "altSpellings":[
@@ -202,8 +213,8 @@
                   "Pentecote",
                   "Pentecôte"
                ],
-               "hint":"",
-               "text":"Lundi de pentecôte"
+               "hint":"Ce lundi-là, sept semaines après Pâques, certains travaillent quand même : c'est la journée de solidarité !",
+               "text":"Lundi de Pentecôte"
             },
             {
                "altSpellings":[
@@ -215,7 +226,7 @@
             },
             {
                "altSpellings":[
-                  "14/06",
+                  "14/07",
                   "14 juillet",
                   "National",
                   "Nationale",
@@ -224,7 +235,7 @@
                   "Fête nationale"
                ],
                "hint":"",
-               "text":"La fête nationale"
+               "text":"Fête nationale du 14 juillet"
             },
             {
                "altSpellings":[
@@ -248,7 +259,7 @@
                   "Noël",
                   "Jour de Noël"
                ],
-               "hint":"",
+               "hint":"Le 25 décembre, ça ne vous dit rien ? Le Père Noël, lui, ne l'oublie jamais !",
                "text":"Le jour de Noël"
             },
             {
@@ -261,11 +272,11 @@
                "text":"Armistice"
             }
          ],
-         "category":"Calendrier/Vacances",
+         "category":"Calendrier et fêtes",
          "exactSpelling":false,
          "id":"76588",
          "isValid":"",
-         "prompt":"Quels sont les jours fériés en France ?",
+         "prompt":"Quels sont les jours fériés nationaux en France ?",
          "subtype":"name",
          "us":true,
          "x":false
@@ -320,24 +331,13 @@
                ],
                "hint":"C'est une petite bête",
                "text":"belette"
-            },
-            {
-               "altSpellings":[
-                  "humain",
-                  "homme",
-                  "homme",
-                  "humain",
-                  "humain"
-               ],
-               "hint":"De mon point de vue, il n'y a aucune différence entre un animal et Michao",
-               "text":"homme"
             }
          ],
          "category":"Musique",
          "exactSpelling":false,
          "id":"76590",
          "isValid":"",
-         "prompt":"Les 6 animaux mentionnés dans la chanson \"La jument de Michao\"",
+         "prompt":"Quels animaux sont cités dans la chanson \"La jument de Michao\" ?",
          "subtype":"name",
          "us":false,
          "x":false
@@ -409,7 +409,7 @@
                "text":"déterminant"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":false,
          "id":"76591",
          "isValid":"",
@@ -447,7 +447,7 @@
                   "Est",
                   "Grand est"
                ],
-               "hint":"Il y en a qui est de l'autre côté que le \"bas-ouest\"",
+               "hint":"Il y en a une qui se trouve à l'opposé du « bas-ouest »",
                "text":"Grand-est"
             },
             {
@@ -461,7 +461,7 @@
                "altSpellings":[
                   "Occitanie"
                ],
-               "hint":"C'est touuuuut en bas de la France",
+               "hint":"C'est tout, tout en bas de la France",
                "text":"Occitanie"
             },
             {
@@ -510,7 +510,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Il y en a un avec Paris à l'intérieur",
+               "hint":"Il y en a une avec Paris à l'intérieur",
                "text":"Ile de france"
             }
          ],
@@ -539,7 +539,7 @@
                "text":"calcium"
             },
             {
-               "hint":"L'un d'eux ressemble à un grand État des Etats-Unis.",
+               "hint":"L'un d'eux ressemble à un grand État des États-Unis.",
                "text":"californium"
             },
             {
@@ -585,7 +585,7 @@
                "altSpellings":[
                   "Kris"
                ],
-               "hint":"N'oubliez pas l'orthographe \"K\". Je ne fais pas de discrimination.",
+               "hint":"N'oubliez pas l'orthographe avec un K. Je ne fais pas de discrimination.",
                "text":"Chris"
             },
             {
@@ -640,7 +640,7 @@
                "altSpellings":[
                   "Toff"
                ],
-               "hint":"Vous pourriez considérer l'arrière de Christopher.",
+               "hint":"Pensez à la fin de « Christophe ».",
                "text":"Tophe"
             },
             {
@@ -654,7 +654,7 @@
                "text":"Criss Cross"
             }
          ],
-         "category":"Factoïdes",
+         "category":"Anecdotes",
          "exactSpelling":true,
          "id":"77196",
          "isValid":"",
@@ -673,7 +673,7 @@
                   "pince à crêpes",
                   "nageoire"
                ],
-               "hint":"Comment peux-tu retourner des pancakes sans ça ?",
+               "hint":"Comment peux-tu retourner des crêpes sans ça ?",
                "text":"spatule"
             },
             {
@@ -725,7 +725,7 @@
                   "coupe-roue à pizza",
                   "roue de coupe"
                ],
-               "hint":"Quel genre d'outil est bon pour un pepperoni avec du fromage ?",
+               "hint":"Quel outil faut-il pour découper une pizza ?",
                "text":"roue à pizza"
             },
             {
@@ -734,7 +734,7 @@
                   "râpe à fromage",
                   "déchiqueteuse"
                ],
-               "hint":"Ce serait vraiment dommage de ce \"râper\" sur celle-là",
+               "hint":"Ce serait vraiment dommage de se « râper » sur celle-là",
                "text":"râpe à fromage"
             },
             {
@@ -764,7 +764,7 @@
                   "rouleau à patisserie",
                   "rouleau à pâte"
                ],
-               "hint":"Etalez cette pâte !",
+               "hint":"Étalez cette pâte !",
                "text":"rouleau à pâtisserie"
             },
             {
@@ -841,7 +841,7 @@
                "altSpellings":[
                   "protéines"
                ],
-               "hint":"Les rats de gymnastique doivent connaître celui-ci.",
+               "hint":"Les accros de la salle de sport doivent connaître celui-ci.",
                "text":"protéine"
             },
             {
@@ -896,7 +896,7 @@
                   "cabernet sauvignon",
                   "cab"
                ],
-               "hint":"Permettez-moi de vous aider. Quel est l'autre mot pour désigner un taxi ?",
+               "hint":"Permettez-moi de vous aider : il commence comme « cabine » et finit comme « sauvignon ».",
                "text":"Cabernet"
             },
             {
@@ -932,7 +932,7 @@
                "altSpellings":[
                   "Montapulchiano"
                ],
-               "hint":"N'oubliez pas la longue phrase qui commence par un \"M\".",
+               "hint":"N'oubliez pas le nom à rallonge qui commence par un M.",
                "text":"Montepulciano"
             },
             {
@@ -1232,14 +1232,14 @@
                   "wookiee",
                   "chewy"
                ],
-               "hint":"Je pense à un GRAND personnage et adorable. Et disons simplement \"hirsute\".",
+               "hint":"Je pense à un GRAND personnage adorable. Et disons simplement « hirsute ».",
                "text":"Chewbacca"
             },
             {
                "altSpellings":[
                   "Ewok"
                ],
-               "hint":"Vous savez ! Les mignons avec leurs têtes de chien écrasées ! Allez.",
+               "hint":"Vous savez ! Les petits nounours qui vivent dans la forêt ! Allez.",
                "text":"Ewoks"
             },
             {
@@ -1568,7 +1568,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Six bouteilles d'eau emballées ensemble sous plastique, ça s'appelle comment ?",
                "text":"pack"
             },
             {
@@ -1579,7 +1579,7 @@
                "text":"kayak"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"77336",
          "isValid":"",
@@ -1675,7 +1675,7 @@
                "text":"Little Boo"
             }
          ],
-         "category":"Films et télévision",
+         "category":"Cinéma et télévision",
          "exactSpelling":true,
          "id":"77337",
          "isValid":"",
@@ -1746,7 +1746,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un château qui se promène tout seul sur ses grandes pattes de métal, vous vous souvenez ?",
                "text":"Le Château Ambulant"
             },
             {
@@ -1764,7 +1764,7 @@
                "text":"Le Vent se lève"
             }
          ],
-         "category":"Cinéma et Télévision",
+         "category":"Cinéma et télévision",
          "exactSpelling":true,
          "id":"77338",
          "isValid":"",
@@ -2386,7 +2386,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Disons que vous êtes un traditionaliste... les gens pourraient vous appeler CELA.",
+               "hint":"Disons que vous êtes un traditionaliste... les gens pourraient vous trouver un peu « old fashioned ».",
                "text":"old fashioned"
             },
             {
@@ -2568,7 +2568,7 @@
                "altSpellings":[
                   "Aviator"
                ],
-               "hint":"Je vais vous donner un indice... The Aviator.",
+               "hint":"Je vais vous donner un indice... Aviator.",
                "text":"[i]The Aviator[/i]"
             }
          ],
@@ -2660,7 +2660,7 @@
                "text":"Épouvantail"
             }
          ],
-         "category":"Animation/Comics",
+         "category":"Animation et BD",
          "exactSpelling":false,
          "id":"78737",
          "isValid":"",
@@ -2728,7 +2728,7 @@
                "text":"commodités"
             }
          ],
-         "category":"Language/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":false,
          "id":"78745",
          "isValid":"",
@@ -2776,7 +2776,7 @@
                "altSpellings":[
                   "Boromire"
                ],
-               "hint":"One does not simply gets his name.",
+               "hint":"« On ne rentre pas si facilement dans le Mordor »... Qui a dit ça, déjà ?",
                "text":"Boromir"
             },
             {
@@ -2815,7 +2815,7 @@
                "text":"Merry"
             }
          ],
-         "category":"Cinéma et Télévision",
+         "category":"Cinéma et télévision",
          "exactSpelling":false,
          "id":"78747",
          "isValid":"",
@@ -2954,7 +2954,7 @@
                "text":"Eau gazeuse"
             }
          ],
-         "category":"Nourriture et Boissons",
+         "category":"Nourriture et boissons",
          "exactSpelling":false,
          "id":"79191",
          "isValid":"",
@@ -3001,7 +3001,7 @@
                "text":"Queens"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"79192",
          "isValid":"",
@@ -3054,7 +3054,7 @@
                   "Saum",
                   "s'abstenir de manger et de boire"
                ],
-               "hint":"Vous ne devez pas nécessairement être rapide, mais pendant ce mois, vous espérez que les couchers de soleil soient plus précoces.",
+               "hint":"Pendant ce mois, on attend le coucher du soleil avec beaucoup d'impatience.",
                "text":"Jeûne"
             },
             {
@@ -3144,7 +3144,7 @@
                "text":"Monaco"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"79220",
          "isValid":"",
@@ -3212,7 +3212,7 @@
                "text":"Orlando"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"79222",
          "isValid":"",
@@ -3240,7 +3240,7 @@
                   "Michael Moutarde",
                   "Col. Moutarde"
                ],
-               "hint":"Grey Poupon, quelqu'un ?",
+               "hint":"Un peu de moutarde, quelqu'un ?",
                "text":"Colonel Moutarde"
             },
             {
@@ -3558,7 +3558,7 @@
                "text":"Melchisédech"
             }
          ],
-         "category":"Nourriture et Boissons",
+         "category":"Nourriture et boissons",
          "exactSpelling":false,
          "id":"79420",
          "isValid":"",
@@ -3751,7 +3751,7 @@
                "text":"iPod"
             }
          ],
-         "category":"Factoïdes",
+         "category":"Anecdotes",
          "exactSpelling":false,
          "id":"79461",
          "isValid":"",
@@ -4053,7 +4053,7 @@
                "altSpellings":[
                   "tarte aux cerises"
                ],
-               "hint":"Savoureux, acidulée et rouge à l'intérieur, comme moi.",
+               "hint":"Savoureuse, acidulée et rouge à l'intérieur, comme moi.",
                "text":"cerise"
             },
             {
@@ -4067,7 +4067,7 @@
                "altSpellings":[
                   "tarte à la citrouille"
                ],
-               "hint":"Cette tarte est un véritable jack-o-lantern de tous les métiers.",
+               "hint":"La citrouille sait tout faire : de la soupe, des lanternes… et des tartes !",
                "text":"citrouille"
             },
             {
@@ -4115,7 +4115,7 @@
                   "Evans",
                   "Kris Evans"
                ],
-               "hint":"Le super soldat original, et le propriétaire du \"cul de l'Amérique\".",
+               "hint":"Le tout premier super soldat, et le fier propriétaire du « fessier de l'Amérique ».",
                "text":"Chris Evans"
             },
             {
@@ -4153,7 +4153,7 @@
                   "Lilly",
                   "Evangeline"
                ],
-               "hint":"La Guêpe à l'Ant-Man titulaire. Perdez vous dans ses yeux !",
+               "hint":"La Guêpe d'[i]Ant-Man[/i]. Perdez-vous dans ses yeux !",
                "text":"Evangeline Lilly"
             },
             {
@@ -4236,7 +4236,7 @@
                   "Renova Super",
                   "Magic Renova"
                ],
-               "hint":"Ce produit va RENOVER votre expérience sanitaire !",
+               "hint":"Ce produit va RÉNOVER votre expérience sanitaire !",
                "text":"Renova"
             },
             {
@@ -4254,7 +4254,7 @@
                   "Tork Premium",
                   "Tork Extra Soft"
                ],
-               "hint":"",
+               "hint":"Celle-là, on la trouve surtout dans les distributeurs des toilettes du bureau.",
                "text":"Tork"
             },
             {
@@ -4324,7 +4324,7 @@
                "text":"ay"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"79613",
          "isValid":"",
@@ -4365,7 +4365,7 @@
                "text":"ex"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"79614",
          "isValid":"",
@@ -4407,7 +4407,7 @@
                "text":"genoux"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"79615",
          "isValid":"",
@@ -4481,7 +4481,7 @@
                "text":"voir des personnes mortes"
             }
          ],
-         "category":"Factoïdes",
+         "category":"Anecdotes",
          "exactSpelling":false,
          "id":"80249",
          "isValid":"",
@@ -4525,7 +4525,7 @@
                   "Rhône Alpes",
                   ""
                ],
-               "hint":"Quel est la région avec le Mont Blanc ? C'est celui-là ? Je ne suis pas sûr.",
+               "hint":"Quelle est la région avec le mont Blanc ? C'est celle-là ? Je ne suis pas sûr.",
                "text":"Rhône-Alpes"
             },
             {
@@ -4546,7 +4546,7 @@
                "altSpellings":[
                   ""
                ],
-               "hint":"Comment appelle t'on déjà cette tarte à base de pâte brisée et de lardons ? Ah oui c'est vrai !",
+               "hint":"Comment appelle-t-on déjà cette tarte à base de pâte brisée et de lardons ? Ah oui, c'est vrai !",
                "text":"Lorraine"
             },
             {
@@ -4564,7 +4564,7 @@
                "text":"Nord-Pas-de-Calais"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":true,
          "id":"80323",
          "isValid":"",
@@ -4618,7 +4618,7 @@
                "text":"Maggie"
             }
          ],
-         "category":"Animation/Livres comiques",
+         "category":"Animation et BD",
          "exactSpelling":false,
          "id":"82672",
          "isValid":"",
@@ -4651,7 +4651,7 @@
                "altSpellings":[
                   ""
                ],
-               "hint":"Vous êtes des AUTRUCHES à ne pas avoir ce pays.",
+               "hint":"Vous faites l'AUTRUCHE si vous ne trouvez pas ce pays.",
                "text":"Autriche"
             },
             {
@@ -4670,7 +4670,7 @@
                "text":"Liechtenstein"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"82674",
          "isValid":"",
@@ -4731,7 +4731,7 @@
                "text":"Timide"
             }
          ],
-         "category":"Films et télévision",
+         "category":"Cinéma et télévision",
          "exactSpelling":false,
          "id":"82695",
          "isValid":"",
@@ -4792,7 +4792,7 @@
                "text":"ou"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"82701",
          "isValid":"",
@@ -4828,7 +4828,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Un instrument de musique arabe en deux lettre. Le connaissez-vous ?",
+               "hint":"Un instrument de musique arabe en deux lettres. Le connaissez-vous ?",
                "text":"ud"
             },
             {
@@ -4853,7 +4853,7 @@
                "text":"ut"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"82702",
          "isValid":"",
@@ -4919,14 +4919,14 @@
             },
             {
                "altSpellings":[
-                  "François Mitterand",
+                  "François Mitterrand",
                   "François Mitteran",
                   "François",
                   "Mitteran",
                   "Mitterant"
                ],
-               "hint":"Cette personne a été présidente le plus longtemps lors du XXe siècle, avec 13 ans en son actif !",
-               "text":"Mitterand"
+               "hint":"Cette personne a été président de la République de 1981 à 1995, soit 14 ans.",
+               "text":"Mitterrand"
             },
             {
                "altSpellings":[
@@ -4940,7 +4940,7 @@
                "text":"Chirac"
             }
          ],
-         "category":"Figures historiques",
+         "category":"Personnages historiques",
          "exactSpelling":false,
          "id":"82707",
          "isValid":"",
@@ -5093,7 +5093,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Elle commence comme une boisson chaude qu'on sert avec un nuage de lait !",
                "text":"Thêta"
             },
             {
@@ -5132,7 +5132,7 @@
                "text":"Oméga"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"83260",
          "isValid":"",
@@ -5166,7 +5166,7 @@
                   "Liukang",
                   "Liou Kang"
                ],
-               "hint":"",
+               "hint":"Le moine Shaolin, héros et champion du tournoi : vous l'avez oublié ?",
                "text":"Liu Kang"
             },
             {
@@ -5187,7 +5187,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"La seule combattante du jeu, militaire des forces spéciales !",
                "text":"Sonya Blade"
             },
             {
@@ -5235,14 +5235,14 @@
                   "Chunli",
                   "Chun Li"
                ],
-               "hint":"",
+               "hint":"La seule combattante du jeu, avec ses macarons et ses coups de pied éclair !",
                "text":"Chun-Li"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Le combattant à la peau verte qui envoie des décharges électriques !",
                "text":"Blanka"
             },
             {
@@ -5263,7 +5263,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Cracheur de feu, contortionniste... Il fait tout !",
+               "hint":"Cracheur de feu, contorsionniste... Il fait tout !",
                "text":"Dhalsim"
             }
          ],
@@ -5363,7 +5363,7 @@
                "text":"Stockholm"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":true,
          "id":"83263",
          "isValid":"",
@@ -5482,7 +5482,7 @@
                "altSpellings":[
                   "Maths"
                ],
-               "hint":"2 + 2 = ?",
+               "hint":"Deux plus deux égale… ?",
                "text":"Mathématiques"
             },
             {
@@ -5536,7 +5536,7 @@
                "altSpellings":[
                   "Techno"
                ],
-               "hint":"",
+               "hint":"La matière où l'on démonte des objets pour comprendre comment ils marchent.",
                "text":"Technologie"
             },
             {
@@ -5562,7 +5562,7 @@
                "text":"Éducation musicale"
             }
          ],
-         "category":"Education",
+         "category":"Éducation",
          "exactSpelling":true,
          "id":"83267",
          "isValid":"",
@@ -5591,7 +5591,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Il y a deux pays portant le nom de P en Amérique du Sud.",
+               "hint":"Il y a deux pays commençant par P en Amérique du Sud.",
                "text":"Pérou"
             },
             {
@@ -5626,7 +5626,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"Il y a deux pays portant le nom de P en Amérique du Sud.",
+               "hint":"Il y a deux pays commençant par P en Amérique du Sud.",
                "text":"Paraguay"
             },
             {
@@ -5644,7 +5644,7 @@
                "text":"Palestine"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"83271",
          "isValid":"",
@@ -5920,19 +5920,19 @@
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Le pays de Mozart et des valses de Vienne !",
                "text":"Autriche"
             },
             {
                "altSpellings":[               
                ],
-               "hint":"",
+               "hint":"Chocolat, montres et fromage à trous : vous voyez lequel ?",
                "text":"Suisse"
             },
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Allons, c'est nous ! Le voisin juste de l'autre côté du Rhin !",
                "text":"France"
             },
             {
@@ -5950,7 +5950,7 @@
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Le pays des tulipes, des moulins et des vélos !",
                "text":"Pays-Bas"
             }
          ],
@@ -6106,7 +6106,7 @@
                "text":"Moselle"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"83328",
          "isValid":"",
@@ -6175,7 +6175,7 @@
                   "Q3",
                   "Quip 3"
                ],
-               "hint":"Vous pouvez en savoir plus sur ce jeu à jackboxgames dot com slash quiplash dash three ! Quelle époque pour être en vie !",
+               "hint":"Vous pouvez en savoir plus sur ce jeu sur jackboxgames point com slash quiplash tiret three ! Quelle époque formidable !",
                "text":"[i]Quiplash 3[/i]"
             },
             {
@@ -6190,21 +6190,21 @@
                   "Devils Details",
                   "The Devils and Details"
                ],
-               "hint":"3 à 8 joueurs peuvent jouer à ce jeu ! Wow ! Pour plus d'informations, rendez-vous sur jackboxgames dot com slash the dash devils dash et dash the dash détails !",
+               "hint":"3 à 8 joueurs peuvent jouer à ce jeu ! Wow ! Pour plus d'informations, rendez-vous sur jackboxgames point com slash the tiret devils tiret and tiret the tiret details !",
                "text":"[i]Les diables et les détails[/i]"
             },
             {
                "altSpellings":[
                   "Champd"
                ],
-               "hint":"On m'a dit que je recevrai une petite commission si vous allez sur jackboxgames dot com slash champd dash up !",
+               "hint":"On m'a dit que je recevrais une petite commission si vous allez sur jackboxgames point com slash champd tiret up !",
                "text":"[i]Champ'd Up[/i]"
             },
             {
                "altSpellings":[
                   "Talk Points"
                ],
-               "hint":"Parfois j'aime aller sur jackboxgames point com slash talking dash points ! C'est comme ça que j'arrive à paraître si jeune et à tourner si bien.",
+               "hint":"Parfois j'aime aller sur jackboxgames point com slash talking tiret points ! C'est comme ça que j'arrive à paraître si jeune et à tourner si bien.",
                "text":"[i]Points de discussion[/i]"
             },
             {
@@ -6212,7 +6212,7 @@
                   "Blather Around",
                   "Blather"
                ],
-               "hint":"Wow ! Combien de jeux a le grand domaine internet jackboxgames dot com slash blather dash round ? Il y en a un qui le fait SÛRMENT !",
+               "hint":"Wow ! Combien de jeux a le grand domaine internet jackboxgames point com slash blather tiret round ? Il y en a un qui le fait SÛREMENT !",
                "text":"[i]Blather 'Round[/i]"
             }
          ],
@@ -6271,7 +6271,7 @@
                "text":"Pacifique"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"83335",
          "isValid":"",
@@ -6323,7 +6323,7 @@
                   "un quart",
                   "le quart"
                ],
-               "hint":"Nous sommes à un quatrième du chemin vers CETTE pièce.",
+               "hint":"Nous sommes au quart du chemin vers CETTE pièce.",
                "text":"quart"
             },
             {
@@ -6396,7 +6396,7 @@
                   "pagaille",
                   "Clé de serrage"
                ],
-               "hint":"Celui-ci est bon à avoir dans votre boîte à outils... de MURDER !",
+               "hint":"Celui-ci est bon à avoir dans votre boîte à outils... de MEURTRE !",
                "text":"Clé à molette"
             },
             {
@@ -6463,7 +6463,7 @@
                "text":"Supérieur"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":false,
          "id":"83340",
          "isValid":"",
@@ -6502,14 +6502,14 @@
                "altSpellings":[
                   "Acier"
                ],
-               "hint":"Repensez aux minéraux que vous pouvez obtenir dans les profondurs, celle-ci coule de source !",
+               "hint":"Repensez aux minerais que vous pouvez trouver dans les profondeurs, celle-ci coule de source !",
                "text":"Fer"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"L'épée qui était, jusqu'à quelques temps, la plus puissante de toutes.",
+               "hint":"L'épée qui était, jusqu'à il y a quelque temps, la plus puissante de toutes.",
                "text":"Diamant"
             },
             {
@@ -6552,7 +6552,7 @@
                   "terti",
                   "tris"
                ],
-               "hint":"",
+               "hint":"Comme dans tricycle, ou dans triangle !",
                "text":"tri"
             },
             {
@@ -6588,7 +6588,7 @@
                   "hexakis",
                   "shat"
                ],
-               "hint":"",
+               "hint":"Pour six, pensez au début de « sexagénaire » !",
                "text":"sexa"
             },
             {
@@ -6640,7 +6640,7 @@
                "text":"decem"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"83399",
          "isValid":"",
@@ -6689,7 +6689,7 @@
                   "Côlon",
                   "Cæcum"
                ],
-               "hint":"",
+               "hint":"Le petit, c'est fait... il ne manque plus que son grand frère !",
                "text":"Gros Intestin"
             },
             {
@@ -6712,7 +6712,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"On observe cet organe lorsque'on cherche la présence de cholestérol.",
+               "hint":"On observe cet organe lorsqu'on cherche la présence de cholestérol.",
                "text":"Foie"
             },
             {
@@ -6726,7 +6726,7 @@
                "text":"Vésicule biliaire"
             }
          ],
-         "category":"Sciences",
+         "category":"Sciences et médecine",
          "exactSpelling":true,
          "id":"83404",
          "isValid":"",
@@ -6741,7 +6741,7 @@
                "altSpellings":[
                   "Gisèle André"
                ],
-               "hint":"Mais tu ne peux pas deviner tous ces personnages en 40 secondes : t'es maucais, t'es mauvais !!",
+               "hint":"Mais tu ne peux pas deviner tous ces personnages en 40 secondes : t'es mauvais, t'es mauvais !!",
                "text":"Gigi"
             },
             {
@@ -6793,11 +6793,11 @@
                   "Christiane Weissmuller",
                   "Weismuller"
                ],
-               "hint":"",
+               "hint":"La compagne de Jérôme, qui en a assez de ses aventures !",
                "text":"Christiane"
             }
          ],
-         "category":"Films et Télévision",
+         "category":"Cinéma et télévision",
          "exactSpelling":true,
          "id":"83441",
          "isValid":"",
@@ -6819,7 +6819,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"On dit parfois que les nuages sont en strates... Ca vous aide?.",
+               "hint":"On dit parfois que les nuages sont en strates... Ça vous aide ?",
                "text":"Stratus"
             },
             {
@@ -6833,14 +6833,14 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un mélange de cirrus et de stratus : un voile tout fin, très haut dans le ciel.",
                "text":"Cirrostratus"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Cirrus et cumulus réunis : ces petits moutons blancs tout là-haut !",
                "text":"Cirrocumulus"
             },
             {
@@ -6854,21 +6854,21 @@
                "altSpellings":[
                   
                ],
-               "hint":"Certains de ces nuages ont comme préfixe un intrument de musique...",
+               "hint":"Certains de ces nuages ont comme préfixe un instrument de musique...",
                "text":"Altocumulus"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un stratus, mais à moyenne altitude : il suffit d'ajouter le bon préfixe.",
                "text":"Altostratus"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"Un type de nuage s'appellait les \"nimbus\", désuet maintenant mais cela a construit d'autres noms !",
+               "hint":"Un type de nuage s'appelait « nimbus » : le nom est désuet, mais il a servi à en construire d'autres !",
                "text":"Cumulonimbus"
             },
             {
@@ -6879,7 +6879,7 @@
                "text":"Nimbostratus"
             }
          ],
-         "category":"Langue/Mots/Grammaire",
+         "category":"Langue et grammaire",
          "exactSpelling":true,
          "id":"83445",
          "isValid":"",
@@ -7021,23 +7021,23 @@
                "altSpellings":[
                   "Guyane française"
                ],
-               "hint":"Cap Canaveral, ça vous dit un truc?",
+               "hint":"Le Centre spatial guyanais est situé à Kourou.",
                "text":"Guyane"
             },
             {
                "altSpellings":[
-                  "Saint Barthélémy",
-                  "St-Barthélémy",
-                  "St Barthélémy"
+                  "Saint Barthélemy",
+                  "St-Barthélemy",
+                  "St Barthélemy"
                ],
                "hint":"On aime bien sanctifier nos territoires, essayez de retrouver des saints.",
-               "text":"Saint-Barthélémy"
+               "text":"Saint-Barthélemy"
             },
             {
                "altSpellings":[
                   "Wallis et Futuna"
                ],
-               "hint":"",
+               "hint":"Deux îles du Pacifique réunies sous un seul nom, avec un « et » au milieu !",
                "text":"Wallis-et-Futuna"
             },
             {
@@ -7065,7 +7065,7 @@
                "text":"Saint-Martin"
             }
          ],
-         "category":"Géographie et points de repère",
+         "category":"Géographie et monuments",
          "exactSpelling":true,
          "id":"86377",
          "isValid":"",

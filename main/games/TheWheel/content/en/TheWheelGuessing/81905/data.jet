@@ -56,7 +56,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -120,7 +120,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
@@ -142,14 +142,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {
    "t": "A",
    "v": "clues_4_clueComment",
    "n": "ClueCommentAudio4",
-   "s": "C'est en deux mots. Ca devrait être assez simple là !"
+   "s": "C'est en deux mots. Ça devrait être assez simple, là !"
   },
   {
    "t": "B",

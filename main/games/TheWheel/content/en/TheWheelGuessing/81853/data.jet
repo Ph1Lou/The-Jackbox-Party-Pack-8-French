@@ -50,18 +50,18 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "Dans le Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu. Ou alors à votre Roue préférée !"
+   "s": "Au Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "Dans le Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu. Ou alors à votre Roue préférée !"
+   "s": "Au Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu. Ou alors à votre Roue préférée !"
   },
   {
    "t": "B",
@@ -76,7 +76,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -98,7 +98,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

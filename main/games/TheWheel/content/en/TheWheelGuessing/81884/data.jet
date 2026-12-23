@@ -54,7 +54,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -93,11 +93,11 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "La série parle de deux jeunes qui s'aiment, et ça se termine... pas super."
+   "s": "La série parle de deux jeunes amoureux, et ça se termine... pas super."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

@@ -76,7 +76,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -119,14 +119,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Elle est délivrée par Tom Hanks. Faisant tout pour être aussi simple que possible."
+   "s": "Elle est prononcée par Tom Hanks, qui fait tout pour être aussi simple que possible."
   },
   {
    "t": "B",

@@ -94,11 +94,11 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "Les personnes nées durant ce mois sont soit des Balances, soit des Scorpions."
+   "s": "Les personnes nées au cours de ce mois sont soit des Balances, soit des Scorpions."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

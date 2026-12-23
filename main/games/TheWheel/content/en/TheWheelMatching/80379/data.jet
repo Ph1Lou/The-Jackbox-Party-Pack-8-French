@@ -19,7 +19,7 @@
    "t": "A",
    "v": "prompt",
    "n": "PromptAudio",
-   "s": "Associez l'acteur à son film correspondant"
+   "s": "Associez chaque interprète de James Bond à l'œuvre dans laquelle il apparaît."
   },
   {
    "t": "B",

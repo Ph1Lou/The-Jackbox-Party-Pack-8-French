@@ -72,7 +72,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -110,14 +110,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "C'est un classique des années 90 ! Ça enlève [i]Snake Eyes[/i] de la table. Brian De Palma, qu'est-ce que t'as fait !?"
+   "s": "C'est un classique des années 90 ! Ça élimine [i]Snake Eyes[/i]. Brian De Palma, qu'est-ce que t'as fait !?"
   },
   {
    "t": "B",
@@ -128,11 +128,11 @@
    "t": "A",
    "v": "clues_4_clue",
    "n": "ClueAudio4",
-   "s": "L'histoire est celle d'un homme qui se trouve au mauvais endroit au mauvais moment."
+   "s": "L'intrigue porte sur un homme qui se trouve au mauvais endroit au mauvais moment."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {

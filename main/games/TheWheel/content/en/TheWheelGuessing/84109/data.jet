@@ -41,7 +41,7 @@
    "t": "A",
    "v": "reveal",
    "n": "RevealAudio",
-   "s": "Vous avez trouvé ? Oui ou nooooooon ?"
+   "s": "Vous l'aviez trouvé ? Oui ou non ?"
   },
   {
    "t": "B",
@@ -94,7 +94,7 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "TIl y a une sorte de jeu au basket-ball qui porte le nom de cet animal, aussi."
+   "s": "Il y a une sorte de jeu au basket-ball qui porte le nom de cet animal, aussi."
   },
   {
    "t": "B",

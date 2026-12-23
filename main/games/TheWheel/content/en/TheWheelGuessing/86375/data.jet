@@ -56,7 +56,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -121,14 +121,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Il est tellement motivé qu’il crie en anglais \"C’est extra !\", probablement après avoir croqué dans un bol rempli de flocons."
+   "s": "Il est tellement motivé qu’il rugit son slogan à pleins poumons, probablement après avoir croqué dans un bol rempli de flocons."
   },
   {
    "t": "B",

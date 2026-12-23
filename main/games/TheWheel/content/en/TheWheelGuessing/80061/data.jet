@@ -77,14 +77,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
    "t": "A",
    "v": "clues_1_clueComment",
    "n": "ClueCommentAudio1",
-   "s": "The average person has 100,000 to 150,000 of these. Et vous croyiez que vous n'aviez que deux exemplaires de chaque chose."
+   "s": "Une personne en moyenne en possède entre 100 000 et 150 000. Et vous croyiez que vous n'aviez que deux exemplaires de chaque chose."
   },
   {
    "t": "B",
@@ -120,7 +120,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {

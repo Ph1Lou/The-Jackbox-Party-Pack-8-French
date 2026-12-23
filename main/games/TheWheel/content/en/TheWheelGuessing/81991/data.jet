@@ -117,14 +117,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Chaque véhicule est immatriculé au nom de la Cité du Vatican. Vous avez déjà été à la DMV de la Cité du Vatican ? C'est plus facile de transformer l'eau en vin que d'en sortir."
+   "s": "Chaque véhicule est immatriculé au nom de la Cité du Vatican. Vous êtes déjà allés à la préfecture de la Cité du Vatican ? C'est plus facile de transformer l'eau en vin que d'en sortir."
   },
   {
    "t": "B",
@@ -139,7 +139,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {

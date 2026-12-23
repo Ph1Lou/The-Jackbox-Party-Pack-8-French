@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasIntroAudio"
   },
   {
@@ -20,7 +20,7 @@
    "t": "A",
    "v": "prompt",
    "n": "PromptAudio",
-   "s": "Environ combien de fois par épisode de [i]La Roue de la Fortune[/i] Vanna White applaudit-elle ?"
+   "s": "Environ combien de fois par épisode de [i]La roue de la fortune[/i] Vanna White applaudit-elle ?"
   },
   {
    "t": "B",

@@ -51,18 +51,18 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "e l'ai goûté pour la première fois lorsqu'un groupe de pâtissiers italiens me l'a offert en échange d'un savoir obscur."
+   "s": "Je l'ai goûté pour la première fois lorsqu'un groupe de pâtissiers italiens me l'a offert en échange d'un savoir obscur."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "e l'ai goûté pour la première fois lorsqu'un groupe de pâtissiers italiens me l'a offert en échange d'un savoir obscur. En général, je n'accepte pas les pots-de-vin, mais il aurait été impoli de refuser un cadeau."
+   "s": "Je l'ai goûté pour la première fois lorsqu'un groupe de pâtissiers italiens me l'a offert en échange d'un savoir obscur. En général, je n'accepte pas les pots-de-vin, mais il aurait été impoli de refuser un cadeau."
   },
   {
    "t": "B",

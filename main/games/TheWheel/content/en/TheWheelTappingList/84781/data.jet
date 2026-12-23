@@ -2,14 +2,14 @@
  "fields": [
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasIntroAudio"
   },
   {
    "t": "A",
    "v": "intro",
    "n": "IntroAudio",
-   "s": "Miaou, en voilà une que je suis sûr que tu obtiendras un parrrrfait."
+   "s": "Miaou, pour celle-ci, je suis sûr que vous ferez un score parrrrfait."
   },
   {
    "t": "B",

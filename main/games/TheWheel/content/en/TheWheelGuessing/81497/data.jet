@@ -19,7 +19,7 @@
    "t": "A",
    "v": "prompt",
    "n": "PromptAudio",
-   "s": "À quel individu célèbre est-ce que je pense ?"
+   "s": "À quelle personne célèbre est-ce que je pense ?"
   },
   {
    "t": "B",
@@ -50,7 +50,7 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "Il est un peu reclus."
+   "s": "Elle est un peu recluse."
   },
   {
    "t": "B",
@@ -71,7 +71,7 @@
    "t": "A",
    "v": "clues_1_clue",
    "n": "ClueAudio1",
-   "s": "Sa photo la plus célèbre a été prise en 1934 par un chirurgien qui a révélé par la suite qu'elle était fausse."
+   "s": "La photo la plus célèbre d'elle a été prise en 1934 par un chirurgien qui a révélé par la suite qu'elle était fausse."
   },
   {
    "t": "B",
@@ -92,18 +92,18 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "Personne ne l'a jamais vu. Il n'existe peut-être même pas !"
+   "s": "Personne ne l'a jamais vue. Elle n'existe peut-être même pas !"
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
    "t": "A",
    "v": "clues_2_clueComment",
    "n": "ClueCommentAudio2",
-   "s": "Personne ne l'a jamais vu. Il n'existe peut-être même pas ! Croyez-moi, ça m'arrive tout le temps."
+   "s": "Personne ne l'a jamais vue. Elle n'existe peut-être même pas ! Croyez-moi, ça m'arrive tout le temps."
   },
   {
    "t": "B",
@@ -114,7 +114,7 @@
    "t": "A",
    "v": "clues_3_clue",
    "n": "ClueAudio3",
-   "s": "Les gens pensent qu'il pourrait ressembler à un plésiosaure."
+   "s": "Les gens pensent qu'elle pourrait ressembler à un plésiosaure."
   },
   {
    "t": "B",
@@ -135,7 +135,7 @@
    "t": "A",
    "v": "clues_4_clue",
    "n": "ClueAudio4",
-   "s": "Il vit dans un immense lac, mais ils appellent ça un loch en Ecosse."
+   "s": "Elle vit dans un immense lac, mais on appelle ça un loch en Écosse."
   },
   {
    "t": "B",

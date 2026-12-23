@@ -51,11 +51,11 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "C'est une star de cinéma qui a une collection de machines à écrire."
+   "s": "C'est une star de cinéma avec une collection de machines à écrire."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -119,7 +119,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {

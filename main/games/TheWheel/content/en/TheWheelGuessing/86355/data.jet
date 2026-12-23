@@ -55,14 +55,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "Cet artiste hip-hop est né en 1999. Donc, si ça ne vous dérange pas, je vais aller de l'avant et me réduire en poussière."
+   "s": "Cet artiste hip-hop est né en 1999. Donc, si ça ne vous dérange pas, je vais tranquillement tomber en poussière."
   },
   {
    "t": "B",

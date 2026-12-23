@@ -76,7 +76,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -94,18 +94,18 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "Elle compte des centaines de lieux qui accueillent les plus grands artistes du monde."
+   "s": "Elle compte des centaines de salles qui accueillent les plus grands artistes du monde."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
    "t": "A",
    "v": "clues_2_clueComment",
    "n": "ClueCommentAudio2",
-   "s": "Elle compte des centaines de lieux qui accueillent les plus grands artistes du monde. Tom Jones, Céline Dion, et bien sûr, Carrot Top !"
+   "s": "Elle compte des centaines de salles qui accueillent les plus grands artistes du monde. Tom Jones, Céline Dion, et bien sûr, Carrot Top !"
   },
   {
    "t": "B",
@@ -141,7 +141,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {

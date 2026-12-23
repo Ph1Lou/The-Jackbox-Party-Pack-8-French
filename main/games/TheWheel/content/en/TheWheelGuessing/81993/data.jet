@@ -94,11 +94,11 @@
    "t": "A",
    "v": "clues_2_clue",
    "n": "ClueAudio2",
-   "s": "Il est célébré pour sa maîtrise du cubisme et du surréalisme."
+   "s": "Il est célèbre pour sa maîtrise du cubisme et du surréalisme."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
@@ -141,7 +141,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {

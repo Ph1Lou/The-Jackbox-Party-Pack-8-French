@@ -30,7 +30,7 @@
    "t": "A",
    "v": "followup",
    "n": "FollowupAudio",
-   "s": "C'est si difficile de garder une trace ! Vous, les humains, vous aaaaaaaadorez vos frontières."
+   "s": "C'est si difficile de garder une trace ! Vous, les humains, vous adorez vos frontières."
   },
   {
    "t": "B",
@@ -76,14 +76,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
    "t": "A",
    "v": "clues_1_clueComment",
    "n": "ClueCommentAudio1",
-   "s": "C'est là que se trouve l'un des plus grands lacs du monde : le lac Titicaca. Celui qui rigole sera au coin."
+   "s": "C'est là que se trouve l'un des plus grands lacs du monde : le lac Titicaca. Le premier qui rigole va au coin."
   },
   {
    "t": "B",
@@ -98,7 +98,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

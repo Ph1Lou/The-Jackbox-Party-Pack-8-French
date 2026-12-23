@@ -19,7 +19,7 @@
    "t": "A",
    "v": "prompt",
    "n": "PromptAudio",
-   "s": "Quel est mon service de streaming le plus utilisé ?"
+   "s": "Quel ÉTAIT mon service de streaming le plus utilisé ?"
   },
   {
    "t": "B",
@@ -72,7 +72,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {

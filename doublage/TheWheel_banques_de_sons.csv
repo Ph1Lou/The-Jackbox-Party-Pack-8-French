@@ -1,0 +1,82 @@
+﻿banque;numero;nom_du_son;texte_anglais;texte_fr;duree_max_s;notes
+TheWheelHost.bank;0;tmp6682332783298357585;Now's your chance to steal the win! Spin away, little one!;C'est le moment de voler la victoire ! Allez-y, tournez !;3.61;aussi dans TheWheelSFX.bank, n° 6
+TheWheelHost.bank;1;o;O;O;0.48;code de la salle épelé
+TheWheelHost.bank;2;allowMeToPresentYourRoomCode;Allow me to present your room code.;Permettez-moi de vous présenter le code de la salle.;2.81;
+TheWheelHost.bank;3;s;S;S;0.58;code de la salle épelé
+TheWheelHost.bank;4;w;W;W;0.73;code de la salle épelé
+TheWheelHost.bank;5;v;V;V;0.64;code de la salle épelé
+TheWheelHost.bank;6;tmp1163357529154291068;It's your turn!;C'est votre tour !;1.43;aussi dans TheWheelSFX.bank, n° 27
+TheWheelHost.bank;7;tmp8049019162933841086;New Spinner!;Au suivant !;1.48;aussi dans TheWheelSFX.bank, n° 34
+TheWheelHost.bank;8;tmp3860295476343789104;We're gonna start this spinning adventure off with you.;C'est avec vous que commence cette aventure.;2.74;aussi dans TheWheelSFX.bank, n° 37
+TheWheelHost.bank;9;tmp25795290665396305;Go ahead and spin me one last time.;Allez, un dernier tour de roue !;2.31;
+TheWheelHost.bank;10;tmp7831397379288551573;I'm ready for a new spinner.;Place à quelqu'un d'autre !;1.55;aussi dans TheWheelSFX.bank, n° 48
+TheWheelHost.bank;11;p;P;P;0.63;code de la salle épelé
+TheWheelHost.bank;12;tmp6694643129239325745;You're up!;À vous !;1.1;aussi dans TheWheelSFX.bank, n° 58
+TheWheelHost.bank;13;b;B;B;0.49;code de la salle épelé
+TheWheelHost.bank;14;u;U;U;0.58;code de la salle épelé
+TheWheelHost.bank;15;tmp437231173994419817;Spin me! You've come all this way to answer this question!;Allez-y ! Vous êtes venus de si loin pour cette réponse !;3.65;
+TheWheelHost.bank;16;tmp3682057721934857075;You still have a chance next, Spinner, so make this one count!;Vous avez encore une chance, alors ne la gâchez pas !;3.37;aussi dans TheWheelSFX.bank, n° 89
+TheWheelHost.bank;17;tmp4858065463929808531;You're about to win the game! Don't let me down!;Vous allez gagner la partie ! Ne me décevez pas !;2.81;
+TheWheelHost.bank;18;g;G;G;0.62;code de la salle épelé
+TheWheelHost.bank;19;tmp8498303859030614457;Hey, how about a spin from a new spinner?;Et si quelqu'un d'autre s'y mettait ?;2.22;aussi dans TheWheelSFX.bank, n° 103
+TheWheelHost.bank;20;tmp3478401016418716372;You ready new spinner?;Prêt pour la suite ?;1.38;aussi dans TheWheelSFX.bank, n° 109
+TheWheelHost.bank;21;f;F;F;0.45;code de la salle épelé
+TheWheelHost.bank;22;tmp1035092096747423928;You can win right now. Give us a spin.;Vous pouvez gagner maintenant. Lancez la roue !;2.78;
+TheWheelHost.bank;23;tmp665744164333832868;This could be the winning spin!;C'est peut-être le tour gagnant !;2.27;
+TheWheelHost.bank;24;tmp3482151544170531558;Make this one count, last spinner!;Dernier tour, donnez tout !;2.43;aussi dans TheWheelSFX.bank, n° 113
+TheWheelHost.bank;25;tmp841114310324621593;You can win it right here!;La victoire est à portée !;1.69;
+TheWheelHost.bank;26;tmp3116245745525532760;With great consideration, I've selected you to spin first.;Après mûre réflexion, c'est vous qui allez commencer.;4.34;aussi dans TheWheelSFX.bank, n° 122
+TheWheelHost.bank;27;d;D;D;0.55;code de la salle épelé
+TheWheelHost.bank;28;theRoomCodeIs;The room code is...;Le code de la salle est...;1.55;
+TheWheelHost.bank;29;tmp3421826233898493405;It's time for one last spin. The spin that will answer everything!;C'est l'heure du dernier tour. Celui qui répondra à tout !;4.92;
+TheWheelHost.bank;30;i;I;I;0.55;code de la salle épelé
+TheWheelHost.bank;31;l;L;L;0.53;code de la salle épelé
+TheWheelHost.bank;32;tmp8755600628095674171;You can still win this one next spinner. Show me what you got.;Vous pouvez encore gagner. Montrez-moi votre talent !;3.27;aussi dans TheWheelSFX.bank, n° 136
+TheWheelHost.bank;33;y;Y;Y;0.61;code de la salle épelé
+TheWheelHost.bank;34;tmp298652308060063390;The last spin duties fall on your oh-so-small shoulders.;Le dernier tour repose sur vos toutes petites épaules.;3.5;aussi dans TheWheelSFX.bank, n° 158
+TheWheelHost.bank;35;tmp1394302134981637734;Go on, you're one spin away from the truth you seek!;Allez, un seul tour vous sépare de la vérité !;3.82;
+TheWheelHost.bank;36;tmp7425590938186438810;Why don't you start things off?;Et si vous commenciez ?;2.13;aussi dans TheWheelSFX.bank, n° 165
+TheWheelHost.bank;37;j;J;J;0.52;code de la salle épelé
+TheWheelHost.bank;38;x;X;X;0.6;code de la salle épelé
+TheWheelHost.bank;39;tmp68610125102562376;It's not too late to snatch victory from the jaws of defeat!;Il n'est pas trop tard pour renverser la situation !;3.5;aussi dans TheWheelSFX.bank, n° 195
+TheWheelHost.bank;40;tmp3168871066434819747;Now's your chance to steal the win next spinner!;C'est le moment de voler la victoire !;2.71;aussi dans TheWheelSFX.bank, n° 205
+TheWheelHost.bank;41;tmp7311805071991784806;The first spinner in this round? Well, that's you, silly.;Qui commence cette manche ? Eh bien, c'est vous !;3.2;aussi dans TheWheelSFX.bank, n° 213
+TheWheelHost.bank;42;tmp441710634667256592;You ready for a new spinner? 'Cause I sure am.;On change de joueur ? Moi, je suis prêt !;2.41;aussi dans TheWheelSFX.bank, n° 214
+TheWheelHost.bank;43;c;C;C;0.7;code de la salle épelé
+TheWheelHost.bank;44;h;H;H;0.62;code de la salle épelé
+TheWheelHost.bank;45;n;N;N;0.5;code de la salle épelé
+TheWheelHost.bank;46;tmp6648637577033682642;This last spin is up to you!;Ce dernier tour est pour vous !;2.28;aussi dans TheWheelSFX.bank, n° 270
+TheWheelHost.bank;47;tmp5262355416720566027;Since you're already here, I'd like you to spin me.;Puisque vous êtes déjà là, lancez donc la roue.;2.99;
+TheWheelHost.bank;48;tmp3215206225450595864;You gotta spin me one last time now.;Encore un dernier tour, maintenant !;2.15;
+TheWheelHost.bank;49;tmp435278045172258441;Spin like it's your last spin of the round!;Lancez comme si c'était la dernière fois !;2.22;aussi dans TheWheelSFX.bank, n° 303
+TheWheelHost.bank;50;q;Q;Q;0.69;code de la salle épelé
+TheWheelHost.bank;51;tmp8489103221936158976;Next spinner.;Au suivant !;1.09;aussi dans TheWheelSFX.bank, n° 310
+TheWheelHost.bank;52;knowWhatTimeItIs;Know what time it is? It's time for a room code.;C'est l'heure ! L'heure du code !;2.36;
+TheWheelHost.bank;53;tmp2678769512677430432;The next spinner is already standing right beside me.;La prochaine personne est déjà juste à côté de moi.;3.39;
+TheWheelHost.bank;54;lookingForARoomCodeIts;Looking for a room code? It's-;Vous cherchez le code ? C'est...;1.75;
+TheWheelHost.bank;55;z;Z;Z;0.65;code de la salle épelé
+TheWheelHost.bank;56;a;A;A;0.53;code de la salle épelé
+TheWheelHost.bank;57;tmp7781337283616207289;It's your time to shine.;C'est votre heure de gloire !;2.08;aussi dans TheWheelSFX.bank, n° 357
+TheWheelHost.bank;58;forYourEnjoyment;For your enjoyment, here's the room code.;Pour votre plaisir, voici le code.;2.35;
+TheWheelHost.bank;59;tmp5655702150704933254;You can still win next spinner, so make this a good one!;Vous pouvez encore gagner, alors soignez ce tour !;3.26;aussi dans TheWheelSFX.bank, n° 358
+TheWheelHost.bank;60;tmp666528040193890376;This could be the very last spin of the game!;C'est peut-être le tout dernier tour !;2.7;
+TheWheelHost.bank;61;tmp1212076243634576299;Now you're already up here. How about a spin?;Vous êtes déjà là-haut. Un petit tour ?;2.38;
+TheWheelHost.bank;62;tmp5619697472848779853;The last spin is all in your tiny meeple hands.;Le dernier tour est entre vos toutes petites mains.;3.46;aussi dans TheWheelSFX.bank, n° 378
+TheWheelHost.bank;63;m;M;M;0.5;code de la salle épelé
+TheWheelHost.bank;64;tmp3252052907839143016;Oh, how I've dreamed that you'd be our first spinner.;Je rêvais que ce soit vous qui commenciez !;2.69;aussi dans TheWheelSFX.bank, n° 390
+TheWheelHost.bank;65;tmp7314666124330428663;I had a feeling you'd be our last spinner.;Je savais que ce serait vous, pour finir !;2.33;aussi dans TheWheelSFX.bank, n° 401
+TheWheelHost.bank;66;tmp4229536379632155185;It's not too late for you next, Spinner! Show me what you're made of;Il n'est pas trop tard ! Montrez ce que vous valez !;3.28;aussi dans TheWheelSFX.bank, n° 403
+TheWheelHost.bank;67;tmp2072631085556079600;While you're up here, you might as well give me a;Tant que vous êtes là, lancez la roue !;2.22;
+TheWheelHost.bank;68;r;R;R;0.56;code de la salle épelé
+TheWheelHost.bank;69;e;E;E;0.49;code de la salle épelé
+TheWheelHost.bank;70;tmp7639662628698491399;Spend me one last time and know the truth.;Un dernier tour, et vous saurez la vérité.;3.3;
+TheWheelHost.bank;71;tmp4410198808392942068;The meeple by my side is our next spinner.;C'est au tour de la personne juste à côté de moi.;3.27;
+TheWheelHost.bank;72;tmp6127536466317094964;The first spin of the round goes to you.;Le premier tour est pour vous.;2.49;aussi dans TheWheelSFX.bank, n° 472
+TheWheelHost.bank;73;k;K;K;0.55;code de la salle épelé
+TheWheelHost.bank;74;tmp3025334036387948226;While you're up here, you might as well give me a spin;Tant que vous êtes là, lancez la roue !;2.45;
+TheWheelHost.bank;75;t;T;T;0.46;code de la salle épelé
+TheWheelHost.bank;76;tmp3403912047056163483;Will this be the winning spin? Put your back into it!;Serait-ce le tour gagnant ? Mettez-y du cœur !;3.26;
+TheWheelSFX.bank;8;spinPowerSliceVOX_01;Power Slice!;Tranche de Pouvoir !;3.13;effet d'écho
+TheWheelSFX.bank;494;powerSlice_10_VOX;Power Slice!;Tranche de Pouvoir !;3.58;effet d'écho
+TheWheelSFX.bank;371;321Countdown_01;3... 2... 1...;Trois !... Deux !... Un !...;6.57;décompte, effet d'écho
+TheWheelMusic.bank;56;winnerFlourishWinnerVOX_01;Winner!;;2.72;non traduit : resté en anglais

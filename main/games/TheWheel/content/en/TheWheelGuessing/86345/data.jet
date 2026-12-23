@@ -97,14 +97,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
    "t": "A",
    "v": "clues_2_clueComment",
    "n": "ClueCommentAudio2",
-   "s": "Ce truc est en fait un long tunnel segmenté sur roues. C'est bizarre ! Il a des roues mais il ne va pas vraiment n'importe où. (réalisation) Huh. Je peux m'identifier à ça."
+   "s": "Ce truc est en fait un long tunnel segmenté sur roues. C'est bizarre ! Il a des roues mais il ne va jamais vraiment nulle part. (réalisation) Tiens. Je peux m'identifier à ça."
   },
   {
    "t": "B",

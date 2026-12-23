@@ -117,14 +117,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {
    "t": "A",
    "v": "clues_3_clueComment",
    "n": "ClueCommentAudio3",
-   "s": "Elle perce des trous dans le bois, le métal ou le béton, parfois avec des mèches ! Allez, j'ai littéralement dit la réponse ! Et alors tout le monde roule des yeux et c'est juste atroce."
+   "s": "Elle perce des trous dans le bois, le métal ou le béton, parfois avec des mèches ! Allez, j'ai littéralement dit la réponse !"
   },
   {
    "t": "B",

@@ -52,11 +52,11 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "Le nom d'une chaîne de café assez célèbre a été inspiré par ce livre."
+   "s": "Le nom d'une chaîne de cafés assez célèbre a été inspiré par ce livre."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {

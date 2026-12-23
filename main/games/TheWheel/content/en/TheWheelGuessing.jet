@@ -2,9 +2,11 @@
     "content": [
         {
             "altSpellings": [
-                "cercle"
+                "cercle",
+                "Le Cercle",
+                "circle"
             ],
-            "answer": "[i]Le Cercle[/i]",
+            "answer": "[i]The Circle[/i]",
             "category": "Cinéma et télévision",
             "clues": [
                 {
@@ -40,17 +42,18 @@
         {
             "altSpellings": [
                 "Blake et Mortimer",
-                "Blake et Mortimer",
+                "Blake & Mortimer",
                 "Blake Mortimer",
+                "Mortimer et Blake",
                 "Mortimer & Blake",
-                "Mortimer et Blake",
-                "Mortimer et Blake",
+                "Mortimer Blake",
                 "Blake et Mortimere",
                 "Blake & Mortimere",
-                "Blake Mortimere"
+                "Blake Mortimere",
+                "Les aventures de Blake et Mortimer"
             ],
             "answer": "[i]Blake & Mortimer[/i]",
-            "category": "Animation/Livres comiques",
+            "category": "Animation et BD",
             "clues": [
                 {
                     "clue": "Cette bande dessinée a été créée en 1946."
@@ -71,7 +74,7 @@
                     "clue": "Leurs noms commencent respectivement par B et M."
                 }
             ],
-            "followup": "Vous vous en souvenez?",
+            "followup": "Vous vous en souvenez ?",
             "id": "79663",
             "isValid": "",
             "prompt": "Quelle est ma bande dessinée préférée ?",
@@ -84,7 +87,9 @@
                 "MAC",
                 "Moteur à explosion",
                 "le moteur à explosion",
-                "un moteur à explosion"
+                "un moteur à explosion",
+                "moteur à combustion interne",
+                "moteur thermique"
             ],
             "answer": "Moteur à combustion",
             "category": "Histoire",
@@ -181,7 +186,7 @@
                 },
                 {
                     "clue": "C'est un classique des années 90 !",
-                    "clueComment": "C'est un classique des années 90 ! Ça enlève [i]Snake Eyes[/i] de la table. Brian De Palma, qu'est-ce que t'as fait !?"
+                    "clueComment": "C'est un classique des années 90 ! Ça élimine [i]Snake Eyes[/i]. Brian De Palma, qu'est-ce que t'as fait !?"
                 },
                 {
                     "clue": "L'intrigue porte sur un homme qui se trouve au mauvais endroit au mauvais moment.",
@@ -230,7 +235,7 @@
             "followup": "Parfois, une roue a simplement besoin de se retourner et de se détendre.",
             "id": "80107",
             "isValid": "",
-            "prompt": "Quel ETAIT mon service de streaming le plus utilisé ?",
+            "prompt": "Quel ÉTAIT mon service de streaming le plus utilisé ?",
             "reveal": "Repose en paix, mon petit...",
             "us": false,
             "x": false
@@ -449,7 +454,7 @@
                 },
                 {
                     "clue": "Il existe une série de films sur un adorable saint-bernard qui porte le même nom que lui.",
-                    "clueComment": "Il existe une série de films sur un adorable saint-bernard qui porte le même nom que lui. La qualité des années 90s est au rendez-vous."
+                    "clueComment": "Il existe une série de films sur un adorable saint-bernard qui porte le même nom que lui. La qualité des années 90 est au rendez-vous."
                 },
                 {
                     "clue": "Son prénom est Ludwig !",
@@ -501,7 +506,7 @@
                 "Le roi Alexandre"
             ],
             "answer": "Alexandre le Grand",
-            "category": "Figures historiques",
+            "category": "Personnages historiques",
             "clues": [
                 {
                     "clue": "Il était originaire de l'ancien royaume grec de Macédoine.",
@@ -513,7 +518,7 @@
                 },
                 {
                     "clue": "Il a eu pour tuteur Aristote.",
-                    "clueComment": "Il a eu pour tuteur Aristote. Quand il était plus jeune, il s'occupait de Play-Doh. (raclement de gorge) Désolé, c'était mauvais."
+                    "clueComment": "Il a eu pour précepteur Aristote. Quand il était plus jeune, il jouait avec de la pâte à Platon. (raclement de gorge) Désolé, c'était mauvais."
                 },
                 {
                     "clue": "Il a fondé la ville d'Alexandrie en Égypte.",
@@ -535,7 +540,7 @@
         {
             "altSpellings": [],
             "answer": "Pérou",
-            "category": "Géographie et points de repère",
+            "category": "Géographie et monuments",
             "clues": [
                 {
                     "clue": "C'est en Amérique du Sud.",
@@ -543,7 +548,7 @@
                 },
                 {
                     "clue": "C'est là que se trouve l'un des plus grands lacs du monde : le lac Titicaca.",
-                    "clueComment": "C'est là que se trouve l'un des plus grands lacs du monde : le lac Titicaca. Celui qui rigole sera au coin."
+                    "clueComment": "C'est là que se trouve l'un des plus grands lacs du monde : le lac Titicaca. Le premier qui rigole va au coin."
                 },
                 {
                     "clue": "Le Machu Picchu se trouve là-bas.",
@@ -591,7 +596,7 @@
                     "clueComment": ""
                 },
                 {
-                    "clue": "Elle vit dans un immense lac, mais ils appellent ça un loch en Ecosse.",
+                    "clue": "Elle vit dans un immense lac, mais on appelle ça un loch en Écosse.",
                     "clueComment": ""
                 }
             ],
@@ -613,7 +618,7 @@
                 "Mer Méditerranée"
             ],
             "answer": "La mer Méditerranée",
-            "category": "Géographie et points de repère",
+            "category": "Géographie et monuments",
             "clues": [
                 {
                     "clue": "C'était un important moyen de commerce et d'échange culturel pour les civilisations naissantes.",
@@ -687,7 +692,7 @@
                 "Langue islandaise"
             ],
             "answer": "Islandais",
-            "category": "Langue/Mots/Grammaire",
+            "category": "Langue et grammaire",
             "clues": [
                 {
                     "clue": "Elle peut être très difficile à apprendre pour les francophones.",
@@ -727,11 +732,11 @@
                 "tous les chemins mène à Rome"
             ],
             "answer": "\"Tous les chemins mènent à Rome\"",
-            "category": "Cinéma et Télévision",
+            "category": "Cinéma et télévision",
             "clues": [
                 {
-                    "clue": "Dans le Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu.",
-                    "clueComment": "Dans le Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu. Ou alors à votre Roue préférée !"
+                    "clue": "Au Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu.",
+                    "clueComment": "Au Moyen Âge, cette expression voulait dire que malgré les difficultés, on pouvait accéder à Dieu. Ou alors à votre Roue préférée !"
                 },
                 {
                     "clue": "C'est également le titre d'un film de 2015 avec Sarah Jessica Parker.",
@@ -764,7 +769,7 @@
                 "Westside Story"
             ],
             "answer": "[i]West Side Story[/i]",
-            "category": "Théâtre/Arts du spectacle",
+            "category": "Théâtre et spectacles",
             "clues": [
                 {
                     "clue": "C'est une comédie musicale très [i]cool[/i].",
@@ -820,7 +825,7 @@
                 },
                 {
                     "clue": "C'est en deux mots.",
-                    "clueComment": "C'est en deux mots. Ca devrait être assez simple là !"
+                    "clueComment": "C'est en deux mots. Ça devrait être assez simple, là !"
                 }
             ],
             "followup": "Hey, vous voulez m'honorer avec un sacrifice à base de steak ? Oui ? Eh bien, faites attention.",
@@ -834,7 +839,7 @@
         {
             "altSpellings": [],
             "answer": "Croatie",
-            "category": "Géographie et points de repère",
+            "category": "Géographie et monuments",
             "clues": [
                 {
                     "clue": "Elle faisait partie de la Yougoslavie.",
@@ -887,7 +892,7 @@
                 },
                 {
                     "clue": "Il produit de la bile.",
-                    "clueComment": "Il produit de la bile. Un de mes jus humains préférés. Je vous le dis, c'est sous-côté !"
+                    "clueComment": "Il produit de la bile. Un de mes jus humains préférés. Je vous le dis, c'est sous-coté !"
                 },
                 {
                     "clue": "Il décompose également les poisons comme les drogues et l'alcool.",
@@ -919,7 +924,7 @@
                 "La vie est comme une boîte de chocolats"
             ],
             "answer": "\"La vie c'est comme une boîte de chocolats\"",
-            "category": "Film/Série TV",
+            "category": "Cinéma et télévision",
             "clues": [
                 {
                     "clue": "La citation est dite en tête-à-tête.",
@@ -935,7 +940,7 @@
                 },
                 {
                     "clue": "Elle est délivrée par Tom Hanks.",
-                    "clueComment": "Elle est délivrée par Tom Hanks. Faisant tout pour être aussi simple que possible."
+                    "clueComment": "Elle est prononcée par Tom Hanks, qui fait tout pour être aussi simple que possible."
                 },
                 {
                     "clue": "Le film s'intitule [i]Forrest Gump[/i]",
@@ -994,7 +999,7 @@
                 "Spidey"
             ],
             "answer": "Spider-Man",
-            "category": "Animation/Livres comiques",
+            "category": "Animation et BD",
             "clues": [
                 {
                     "clue": "Il était auparavant faible et sans prétention, jusqu'à ce qu'un accident bizarre lui donne des superpouvoirs.",
@@ -1152,7 +1157,7 @@
                 },
                 {
                     "clue": "Chaque véhicule est immatriculé au nom de la Cité du Vatican.",
-                    "clueComment": "Chaque véhicule est immatriculé au nom de la Cité du Vatican. Vous avez déjà été à la DMV de la Cité du Vatican ? C'est plus facile de transformer l'eau en vin que d'en sortir."
+                    "clueComment": "Chaque véhicule est immatriculé au nom de la Cité du Vatican. Vous êtes déjà allés à la préfecture de la Cité du Vatican ? C'est plus facile de transformer l'eau en vin que d'en sortir."
                 },
                 {
                     "clue": "Je vais être franc : c'est l'automobile utilisée par le chef de l'Église catholique.",
@@ -1206,7 +1211,7 @@
         {
             "altSpellings": [],
             "answer": "Octobre",
-            "category": "Calendrier/Vacances",
+            "category": "Calendrier et fêtes",
             "clues": [
                 {
                     "clue": "Aux États-Unis, c'est le mois national de la pizza, et dans le catholicisme, c'est le mois du saint rosaire.",
@@ -1313,8 +1318,8 @@
             "category": "Religion",
             "clues": [
                 {
-                    "clue": "Il surcuit violemment les hamburgers lors de nos réunions de famille.",
-                    "clueComment": "Il surcuit violemment les hamburgers à nos réunions de famille. C'est plus une plainte qu'un indice. Il fallait juste que ça sorte de ma poitrine."
+                    "clue": "Il carbonise violemment les hamburgers lors de nos réunions de famille.",
+                    "clueComment": "Il carbonise violemment les hamburgers à nos réunions de famille. C'est plus une plainte qu'un indice. Il fallait juste que ça sorte."
                 },
                 {
                     "clue": "Ses enfants s'appellent Phobos et Deimos, alias Panique et Terreur.",
@@ -1330,7 +1335,7 @@
                 },
                 {
                     "clue": "C'est le dieu de la guerre.",
-                    "clueComment": "C'est le dieu de la guerre. Et il ne se tait jaaaaamais à ce sujet."
+                    "clueComment": "C'est le dieu de la guerre. Et il n'arrête jamais, mais alors jamais, d'en parler."
                 },
                 {
                     "clue": "Les Romains l'appelaient Mars, mais vous le connaissez probablement sous son autre nom à consonance astrologique.",
@@ -1391,7 +1396,7 @@
                 "Le Sahara"
             ],
             "answer": "désert du Sahara",
-            "category": "Géographie et points de repère",
+            "category": "Géographie et monuments",
             "clues": [
                 {
                     "clue": "Il y avait du sable partout.",
@@ -1461,10 +1466,10 @@
                 "croque-mort"
             ],
             "answer": "Embaumeur",
-            "category": "Professions",
+            "category": "Métiers",
             "clues": [
                 {
-                    "clue": "Ce n'est pas la plus [i]vieille[/i] profession du monde, mais mais elle aurait pu faire concurrence.",
+                    "clue": "Ce n'est pas la plus [i]vieille[/i] profession du monde, mais elle aurait pu faire concurrence.",
                     "clueComment": "Ce n'est pas la plus [i]vieille[/i] profession du monde, mais elle aurait pu faire concurrence. Et des services très différents sont proposés."
                 },
                 {
@@ -1518,7 +1523,7 @@
             "id": "84109",
             "isValid": "",
             "prompt": "Quel est le mot de passe de mon réseau Wi-Fi ?",
-            "reveal": "Tu l'as bien fait ? Oui ou non ?",
+            "reveal": "Vous l'aviez trouvé ? Oui ou non ?",
             "us": false,
             "x": false
         },
@@ -1531,7 +1536,7 @@
                 "observation des oiseaux"
             ],
             "answer": "Ornithologie",
-            "category": "Professions",
+            "category": "Métiers",
             "clues": [
                 {
                     "clue": "Cela implique de s'asseoir tranquillement et d'attendre.",
@@ -1718,7 +1723,7 @@
                 "Las Vegas"
             ],
             "answer": "Las Vegas !",
-            "category": "Géographie et points de repère",
+            "category": "Géographie et monuments",
             "clues": [
                 {
                     "clue": "C'est au milieu du désert.",
@@ -1813,7 +1818,7 @@
             "clues": [
                 {
                     "clue": "Elle est censé être \"saine\" et ne contient pas de cholestérol.",
-                    "clueComment": "Elle est censé être \"saine\" et ne contient pas de cholestérol. Comme si ça m'intéressait."
+                    "clueComment": "Elle est censée être « saine » et ne contient pas de cholestérol. Comme si ça m'intéressait."
                 },
                 {
                     "clue": "Ce type d'aliment est techniquement une légumineuse.",
@@ -2065,7 +2070,7 @@
             "altSpellings": [
                 "La Baleine",
                 "Moby Dick",
-                "MobyDick",
+                "MobyDick"
             ],
             "answer": "[i]Moby Dick[/i]",
             "category": "Littérature",
@@ -2135,7 +2140,7 @@
                 "Curie"
             ],
             "answer": "Marie Curie",
-            "category": "Figures historiques",
+            "category": "Personnages historiques",
             "clues": [
                 {
                     "clue": "Elle est née le 7 novembre 1867 à Varsovie, en Pologne.",
@@ -2190,7 +2195,7 @@
             "id": "85201",
             "isValid": "",
             "prompt": "Quel est le magazine de mode que je considère comme indispensable ?",
-            "reveal": "N'hésitez pas à taper votre réponse aussi lentement que possible. Vous savez à quel point cela me fait vibrer.",
+            "reveal": "N'hésitez pas à taper votre réponse aussi lentement que possible. Vous savez à quel point j'adore le suspense.",
             "us": false,
             "x": false
         },
@@ -2229,7 +2234,7 @@
         {
             "altSpellings": [],
             "answer": "Socrate",
-            "category": "Figures historiques",
+            "category": "Personnages historiques",
             "clues": [
                 {
                     "clue": "Nous avons un peu traîné ensemble à l'époque de la Grèce antique.",
@@ -2249,7 +2254,7 @@
                 },
                 {
                     "clue": "Allo ? La méthode socratique ?",
-                    "clueComment": "Allo ? La méthode socratique ? Je sais que vous avez entendu parler de ce chat cool. De plus, j'ai... essentiellement dit son nom. Donc."
+                    "clueComment": "Allô ? La méthode socratique ? Je sais que vous avez entendu parler de ce type génial. Et puis, j'ai… pratiquement dit son nom. Donc."
                 }
             ],
             "followup": null,
@@ -2279,7 +2284,7 @@
                 },
                 {
                     "clue": "Ce tissu est doux et lisse, parfait pour les rideaux ou les capes.",
-                    "clueComment": "Ce tissu est doux et lisse, parfait pour les rideaux ou les capes. Oh, comme j'ai envie de frôler tendrement ses poils ras contre mes joues tranchées !"
+                    "clueComment": "Ce tissu est doux et lisse, parfait pour les rideaux ou les capes. Oh, comme j'aimerais m'en draper, toutes tranches confondues !"
                 },
                 {
                     "clue": "Son nom commence par un V, si vous voulez savoir. Oh, si doux... si dramatique... c'est le tissu dans lequel j'ai tant envie de me vêtir.",
@@ -2381,7 +2386,7 @@
                 },
                 {
                     "clue": "Sur ce site, les utilisateurs peuvent télécharger leurs curriculum vitae (ou CV) pour postuler à des emplois.",
-                    "clueComment": "Sur ce site, les utilisateurs peuvent télécharger leurs curriculum vitae (ou CV) pour postuler à des emplois. C'est vraiment fascinant de voir combien d'entre vous maîtrisent Microsoft Word."
+                    "clueComment": "Sur ce site, les utilisateurs peuvent mettre en ligne leur CV pour postuler à des emplois. C'est vraiment fascinant de voir combien d'entre vous maîtrisent Microsoft Word."
                 },
                 {
                     "clue": "Son nom vient du fait que vous pouvez utiliser le site pour vous mettre en lien avec d'autres personnes.",
@@ -2427,7 +2432,7 @@
                 },
                 {
                     "clue": "Ce truc est en fait un long tunnel segmenté sur roues.",
-                    "clueComment": "Ce truc est en fait un long tunnel segmenté sur roues. C'est bizarre ! Il a des roues mais il ne va pas vraiment n'importe où. (réalisation) Huh. Je peux m'identifier à ça."
+                    "clueComment": "Ce truc est en fait un long tunnel segmenté sur roues. C'est bizarre ! Il a des roues mais il ne va jamais vraiment nulle part. (réalisation) Tiens. Je peux m'identifier à ça."
                 },
                 {
                     "clue": "Son habitat naturel est l'aéroport.",
@@ -2533,7 +2538,7 @@
                 },
                 {
                     "clue": "Sa couleur claire est due à sa teneur en graisses.",
-                    "clueComment": "Sa couleur claire est due à sa teneur en graisse. Ce qui est, pour moi, un drapeau rouge."
+                    "clueComment": "Sa couleur claire est due à sa teneur en graisse. Ce qui est, pour moi, un signal d'alarme."
                 },
                 {
                     "clue": "Ça sort d'un animal vivant.",
@@ -2608,7 +2613,7 @@
             "clues": [
                 {
                     "clue": "Cet artiste hip-hop est né en 1999.",
-                    "clueComment": "Cet artiste hip-hop est né en 1999. Donc, si ça ne vous dérange pas, je vais aller de l'avant et me réduire en poussière."
+                    "clueComment": "Cet artiste hip-hop est né en 1999. Donc, si ça ne vous dérange pas, je vais tranquillement tomber en poussière."
                 },
                 {
                     "clue": "Son prénom légal, Montero, fait également partie du titre d'une de leurs chansons à succès.",
@@ -2699,7 +2704,7 @@
                 },
                 {
                     "clue": "Il est tellement motivé qu’il crie en anglais \"C’est extra !\"",
-                    "clueComment": "Il est tellement motivé qu’il crie en anglais \"C’est extra !\", probablement après avoir croqué dans un bol rempli de flocons."
+                    "clueComment": "Il est tellement motivé qu’il rugit son slogan à pleins poumons, probablement après avoir croqué dans un bol rempli de flocons."
                 },
                 {
                     "clue": "Sérieusement, qui d’autre qu’un tigre pourrait vous vendre des céréales en vous regardant droit dans les yeux avec un sourire digne d’un dentifrice ?",
@@ -2716,7 +2721,7 @@
         },
         {
             "altSpellings": [
-                "Bats",
+                "Bats"
             ],
             "answer": "Guillaume Bats",
             "category": "Célébrités",
@@ -2797,7 +2802,7 @@
                 "tap dance"
             ],
             "answer": "Claquettes",
-            "category": "Théâtre/Arts du spectacle",
+            "category": "Théâtre et spectacles",
             "clues": [
                 {
                     "clue": "Parmi les danseurs célèbres de ce style figurent Bill Robinson, Savion Glover et Gregory Hines.",

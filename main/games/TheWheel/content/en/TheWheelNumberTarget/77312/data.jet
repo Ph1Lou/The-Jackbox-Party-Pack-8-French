@@ -23,14 +23,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasFollowupAudio"
   },
   {
    "t": "A",
    "v": "followup",
    "n": "FollowupAudio",
-   "s": "In feet, please"
+   "s": "En mètres, s'il vous plaît."
   },
   {
    "t": "B",

@@ -55,7 +55,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
@@ -73,18 +73,18 @@
    "t": "A",
    "v": "clues_1_clue",
    "n": "ClueAudio1",
-   "s": "Sa couleur claire est due à sa teneur en graisse."
+   "s": "Sa couleur claire est due à sa teneur en graisses."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
    "t": "A",
    "v": "clues_1_clueComment",
    "n": "ClueCommentAudio1",
-   "s": "Sa couleur claire est due à sa teneur en graisse. Ce qui est, pour moi, un red flag."
+   "s": "Sa couleur claire est due à sa teneur en graisse. Ce qui est, pour moi, un signal d'alarme."
   },
   {
    "t": "B",
@@ -99,7 +99,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
@@ -121,7 +121,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio3"
   },
   {

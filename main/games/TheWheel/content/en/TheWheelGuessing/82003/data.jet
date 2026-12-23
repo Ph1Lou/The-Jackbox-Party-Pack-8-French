@@ -30,7 +30,7 @@
    "t": "A",
    "v": "followup",
    "n": "FollowupAudio",
-   "s": "Il est juste... un peu trop"
+   "s": "Il est juste... un peu trop."
   },
   {
    "t": "B",
@@ -51,18 +51,18 @@
    "t": "A",
    "v": "clues_0_clue",
    "n": "ClueAudio0",
-   "s": "Il surcuit violemment les hamburgers à nos réunions de famille."
+   "s": "Il carbonise violemment les hamburgers lors de nos réunions de famille."
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "Il surcuit violemment les hamburgers à nos réunions de famille. C'est plus une plainte qu'un indice. Il fallait juste que ça sorte de ma poitrine."
+   "s": "Il carbonise violemment les hamburgers à nos réunions de famille. C'est plus une plainte qu'un indice. Il fallait juste que ça sorte."
   },
   {
    "t": "B",
@@ -77,7 +77,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -141,14 +141,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio4"
   },
   {
    "t": "A",
    "v": "clues_4_clueComment",
    "n": "ClueCommentAudio4",
-   "s": "C'est le dieu de la guerre. Et il ne se tait jaaaaamais à ce sujet."
+   "s": "C'est le dieu de la guerre. Et il n'arrête jamais, mais alors jamais, d'en parler."
   },
   {
    "t": "B",

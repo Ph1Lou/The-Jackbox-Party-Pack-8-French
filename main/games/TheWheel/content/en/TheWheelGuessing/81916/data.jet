@@ -77,7 +77,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
@@ -99,14 +99,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio2"
   },
   {
    "t": "A",
    "v": "clues_2_clueComment",
    "n": "ClueCommentAudio2",
-   "s": "Il produit de la bile. Un de mes jus humains préférés. Je vous le dis, c'est sous-côté !"
+   "s": "Il produit de la bile. Un de mes jus humains préférés. Je vous le dis, c'est sous-coté !"
   },
   {
    "t": "B",

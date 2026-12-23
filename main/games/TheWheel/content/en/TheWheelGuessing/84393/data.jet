@@ -55,14 +55,14 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio0"
   },
   {
    "t": "A",
    "v": "clues_0_clueComment",
    "n": "ClueCommentAudio0",
-   "s": "Elle est censé être \"saine\" et ne contient pas de cholestérol. Comme si ça m'intéressait."
+   "s": "Elle est censée être « saine » et ne contient pas de cholestérol. Comme si ça m'intéressait."
   },
   {
    "t": "B",
@@ -77,7 +77,7 @@
   },
   {
    "t": "B",
-   "v": "false",
+   "v": "true",
    "n": "HasClueCommentAudio1"
   },
   {
